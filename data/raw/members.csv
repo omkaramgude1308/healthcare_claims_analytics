@@ -1,0 +1,1001 @@
+member_id,first_name,last_name,gender,age,state,enrollment_date,plan_type,risk_score
+M0000001,Jeffery,Morrow,Male,4,WA,2021-01-31,PPO,1.68
+M0000002,Wesley,Jackson,Male,18,WA,2019-02-24,High Deductible,1.05
+M0000003,William,Sanders,Male,76,OH,2018-05-11,HMO,0.97
+M0000004,Michael,Hartman,Male,28,NY,2023-09-01,High Deductible,0.97
+M0000005,Randy,Richards,Male,72,NY,2025-04-15,High Deductible,3.25
+M0000006,Melissa,Ward,Female,29,GA,2024-08-10,EPO,2.01
+M0000007,Paul,Bartlett,Male,21,WA,2022-09-28,EPO,0.79
+M0000008,Sarah,Christensen,Female,20,NY,2021-10-10,HMO,1.73
+M0000009,Joshua,Durham,Male,49,TX,2022-01-10,EPO,1.4
+M0000010,Michelle,Nguyen,Female,6,WA,2023-02-25,High Deductible,0.15
+M0000011,Blake,Lewis,Male,49,TX,2024-03-11,EPO,0.47
+M0000012,Stacy,Mccormick,Female,74,NY,2025-11-25,HMO,1.47
+M0000013,James,Wang,Male,85,NY,2021-03-31,HMO,3.06
+M0000014,Billy,Martinez,Male,13,OH,2021-02-12,Medicare Advantage,0.97
+M0000015,Jacqueline,Clark,Female,21,PA,2021-12-26,PPO,0.74
+M0000016,Jessica,Walker,Female,90,MO,2025-08-31,HMO,1.27
+M0000017,Mitchell,Pierce,Male,69,WA,2020-09-29,PPO,0.7
+M0000018,Margaret,Reynolds,Female,49,IL,2025-03-06,High Deductible,0.92
+M0000019,Shane,Kelley,Male,88,PA,2018-08-18,PPO,1.15
+M0000020,Brent,Lindsey,Male,41,OH,2021-01-01,HMO,0.45
+M0000021,James,Fowler,Male,73,MO,2021-07-12,PPO,2.08
+M0000022,Maria,Cooper,Female,51,MO,2025-03-18,Medicare Advantage,0.37
+M0000023,Rodney,Bauer,Male,34,FL,2020-10-07,High Deductible,0.33
+M0000024,Janet,Brooks,Female,75,OH,2024-07-18,Medicare Advantage,1.35
+M0000025,Lori,Bonilla,Female,29,FL,2023-09-19,Medicare Advantage,1.97
+M0000026,Christopher,Jones,Male,7,TN,2019-03-26,PPO,1.33
+M0000027,James,Maldonado,Male,88,OH,2024-09-08,HMO,1.07
+M0000028,Linda,Trevino,Female,49,MI,2023-04-02,High Deductible,0.92
+M0000029,Kristy,Brown,Female,71,TN,2018-02-17,HMO,0.8
+M0000030,Rebecca,Lynn,Female,83,PA,2019-04-02,EPO,2.41
+M0000031,Christine,Nelson,Female,21,GA,2018-01-14,EPO,1.48
+M0000032,Joe,Collier,Male,65,MO,2019-03-12,EPO,0.85
+M0000033,Taylor,Perkins,Male,20,PA,2019-10-24,High Deductible,0.66
+M0000034,Joseph,Torres,Male,77,PA,2023-06-25,HMO,1.81
+M0000035,Robert,Stewart,Male,47,MO,2021-06-13,PPO,2.37
+M0000036,Keith,Cole,Male,31,MO,2024-05-12,HMO,2.23
+M0000037,Rodney,Campbell,Male,63,TN,2018-10-11,High Deductible,0.56
+M0000038,Patrick,Grant,Male,17,AZ,2023-05-01,High Deductible,0.91
+M0000039,Omar,Drake,Male,34,NC,2024-10-20,Medicare Advantage,0.79
+M0000040,Daniel,Skinner,Male,70,MA,2025-09-26,PPO,1.01
+M0000041,Paula,Pierce,Female,52,AZ,2025-04-15,EPO,2.07
+M0000042,Kayla,Thomas,Female,67,GA,2019-05-11,PPO,2.87
+M0000043,Sean,Bailey,Male,9,PA,2018-03-28,High Deductible,1.52
+M0000044,John,Cook,Male,76,NY,2018-01-30,HMO,0.68
+M0000045,Sergio,Bender,Male,30,TX,2018-05-09,EPO,1.13
+M0000046,William,Ramos,Male,66,NY,2021-02-14,Medicare Advantage,3.23
+M0000047,Joseph,Martin,Male,70,FL,2024-05-27,High Deductible,1.25
+M0000048,Sherry,Hart,Female,32,MA,2023-04-22,Medicare Advantage,0.92
+M0000049,Mark,Kelley,Male,13,TX,2025-05-23,Medicare Advantage,0.98
+M0000050,Janet,Finley,Female,55,OH,2023-03-28,HMO,1.52
+M0000051,Christopher,Harvey,Male,8,OH,2021-10-21,HMO,0.58
+M0000052,Andrew,Soto,Male,25,NY,2024-01-06,Medicare Advantage,0.77
+M0000053,William,Deleon,Male,55,FL,2021-02-14,Medicare Advantage,2.2
+M0000054,Ernest,Garcia,Male,10,GA,2024-03-04,HMO,1.49
+M0000055,David,Wang,Male,84,NC,2018-03-02,HMO,1.26
+M0000056,Thomas,Rodriguez,Male,22,OH,2023-06-13,Medicare Advantage,2.28
+M0000057,Michael,Jimenez,Male,52,MO,2018-08-29,PPO,0.64
+M0000058,Karen,Dunlap,Female,1,OH,2020-12-22,Medicare Advantage,0.89
+M0000059,Cheyenne,Hunter,Female,55,WA,2024-03-26,Medicare Advantage,1.46
+M0000060,Adam,Day,Male,25,IL,2020-06-10,HMO,1.42
+M0000061,Keith,Marks,Male,41,CA,2018-07-25,High Deductible,0.3
+M0000062,Kelsey,Sims,Female,65,MO,2023-12-16,PPO,0.83
+M0000063,John,Bailey,Male,66,TX,2020-02-01,HMO,1.03
+M0000064,Andrew,Aguirre,Male,87,TN,2020-08-21,Medicare Advantage,1.57
+M0000065,David,Carpenter,Male,73,NY,2024-06-29,High Deductible,1.42
+M0000066,James,Thomas,Male,80,TX,2022-09-14,High Deductible,1.1
+M0000067,Leslie,Carrillo,Female,34,NY,2025-07-06,EPO,0.15
+M0000068,Jeffrey,Lee,Male,34,OH,2019-06-21,EPO,1.14
+M0000069,Caitlyn,Sampson,Female,41,MO,2018-10-25,HMO,1.22
+M0000070,Melissa,Mckenzie,Female,80,MI,2019-02-14,HMO,5.0
+M0000071,Jason,Mcintyre,Male,65,IL,2019-06-27,EPO,1.0
+M0000072,Frederick,Jones,Male,32,PA,2021-03-13,PPO,1.46
+M0000073,Jessica,Sutton,Female,70,WA,2021-05-24,High Deductible,2.53
+M0000074,Brian,Ellis,Male,86,TN,2024-03-21,EPO,1.99
+M0000075,Eugene,Taylor,Male,18,IL,2019-04-18,HMO,2.95
+M0000076,Dylan,Chandler,Male,35,IL,2024-10-13,PPO,0.3
+M0000077,Vickie,Gonzalez,Female,27,AZ,2025-02-10,EPO,0.48
+M0000078,Melody,Allen,Female,33,MO,2018-07-28,HMO,0.73
+M0000079,Susan,Cox,Female,36,CA,2018-01-15,EPO,0.25
+M0000080,Jesus,Kelley,Male,82,IL,2019-10-24,Medicare Advantage,1.23
+M0000081,Chelsea,Williams,Female,72,CA,2019-04-04,HMO,0.52
+M0000082,Anthony,Larson,Male,70,CA,2022-02-21,High Deductible,3.2
+M0000083,Mark,Valdez,Male,56,FL,2018-06-21,EPO,0.59
+M0000084,Stacey,Murphy,Female,6,MO,2022-01-05,PPO,0.9
+M0000085,Brad,Davis,Male,86,TX,2021-12-19,High Deductible,2.07
+M0000086,Natalie,Miller,Female,80,WA,2019-09-26,PPO,0.37
+M0000087,Taylor,Cox,Male,23,MO,2022-08-16,HMO,0.23
+M0000088,Michael,Moss,Male,43,MA,2022-08-14,PPO,1.34
+M0000089,Pamela,Williams,Female,21,MA,2025-11-12,HMO,1.42
+M0000090,Terri,Gilmore,Female,5,TN,2023-04-12,PPO,2.03
+M0000091,Bobby,Shaw,Male,59,PA,2021-06-04,PPO,1.7
+M0000092,Christopher,Baker,Male,4,AZ,2020-03-02,Medicare Advantage,1.46
+M0000093,Cristina,Caldwell,Female,36,TN,2018-10-12,EPO,0.65
+M0000094,Victoria,Sanchez,Female,83,NC,2022-06-26,High Deductible,1.39
+M0000095,Dorothy,Foster,Female,4,TX,2020-12-05,PPO,1.45
+M0000096,Jacqueline,Turner,Female,5,TX,2024-09-09,Medicare Advantage,0.63
+M0000097,Carol,Ward,Female,41,OH,2024-10-19,High Deductible,3.8
+M0000098,Jeffrey,Gordon,Male,50,MO,2024-06-19,PPO,1.65
+M0000099,Christine,Willis,Female,6,WA,2022-11-22,HMO,0.49
+M0000100,Jesse,Mejia,Male,47,OH,2018-10-14,EPO,2.03
+M0000101,Christine,Williams,Female,85,TN,2019-05-26,EPO,2.27
+M0000102,Michelle,Clayton,Female,86,OH,2021-08-29,Medicare Advantage,1.58
+M0000103,Maria,Johnson,Female,71,FL,2020-02-25,Medicare Advantage,0.96
+M0000104,Jennifer,Ramsey,Female,87,WA,2019-12-14,High Deductible,0.61
+M0000105,Renee,Meadows,Female,52,NC,2018-01-02,EPO,1.1
+M0000106,Melissa,Rice,Female,27,OH,2024-07-03,High Deductible,1.5
+M0000107,Deborah,Gibbs,Female,60,GA,2022-12-17,PPO,1.18
+M0000108,Sydney,Roth,Female,22,AZ,2018-12-14,EPO,3.03
+M0000109,Linda,Hall,Female,12,TN,2020-08-20,EPO,1.83
+M0000110,George,Turner,Male,26,FL,2018-04-11,HMO,0.55
+M0000111,Austin,Ross,Male,61,MI,2018-10-26,Medicare Advantage,0.44
+M0000112,Shannon,Preston,Female,81,MI,2020-03-07,Medicare Advantage,1.66
+M0000113,Michele,Dennis,Female,52,NY,2019-08-28,HMO,0.98
+M0000114,David,Mathis,Male,55,NY,2019-12-22,High Deductible,1.94
+M0000115,Rebecca,Webb,Female,7,NC,2020-10-17,HMO,1.65
+M0000116,Michelle,Johnson,Female,18,MA,2023-03-19,High Deductible,1.1
+M0000117,Tanya,Marsh,Female,57,MI,2023-08-30,Medicare Advantage,0.56
+M0000118,Sharon,Lopez,Female,21,WA,2023-04-29,Medicare Advantage,0.26
+M0000119,Mary,Hunt,Female,32,TN,2025-02-24,EPO,1.37
+M0000120,Beverly,Bell,Female,81,NY,2021-01-29,Medicare Advantage,0.36
+M0000121,Charles,Mcdaniel,Male,37,NY,2021-01-17,EPO,0.54
+M0000122,Meghan,Greer,Female,70,TX,2019-07-21,PPO,1.31
+M0000123,Stephen,Brown,Male,50,WA,2019-09-18,PPO,1.22
+M0000124,Chad,Villanueva,Male,54,OH,2021-09-17,High Deductible,0.41
+M0000125,Beth,Roberson,Female,54,CA,2020-04-27,Medicare Advantage,2.44
+M0000126,Emily,Branch,Female,75,WA,2018-03-22,High Deductible,2.4
+M0000127,Melissa,Mason,Female,62,CA,2021-12-11,EPO,1.7
+M0000128,Robin,Deleon,Female,54,NC,2024-02-15,High Deductible,1.7
+M0000129,Frederick,Jones,Male,63,NY,2021-01-22,Medicare Advantage,1.7
+M0000130,Lauren,George,Female,4,OH,2021-10-08,Medicare Advantage,2.26
+M0000131,Eugene,Jones,Male,60,MO,2019-06-07,High Deductible,1.86
+M0000132,Micheal,Hernandez,Male,51,MI,2024-04-30,HMO,0.6
+M0000133,Evan,Simmons,Male,83,OH,2019-07-10,Medicare Advantage,0.97
+M0000134,Roy,Stewart,Male,7,IL,2022-04-02,EPO,4.76
+M0000135,Steven,Craig,Male,59,PA,2021-10-14,Medicare Advantage,0.16
+M0000136,Cynthia,Wilson,Female,54,IL,2018-12-02,Medicare Advantage,0.79
+M0000137,Gerald,Rodriguez,Male,70,CA,2021-12-04,PPO,2.45
+M0000138,Jesus,Shaffer,Male,84,CA,2018-05-08,PPO,0.63
+M0000139,James,Graham,Male,3,MI,2019-09-17,PPO,1.89
+M0000140,Jacob,Webster,Male,61,AZ,2019-04-14,High Deductible,1.21
+M0000141,Cameron,Evans,Male,60,WA,2020-11-15,EPO,0.67
+M0000142,Casey,Murray,Male,78,MI,2019-04-15,PPO,0.13
+M0000143,Kimberly,Cox,Female,14,MI,2018-04-16,EPO,1.34
+M0000144,Andrea,Alvarado,Female,51,WA,2020-03-23,HMO,0.59
+M0000145,Chris,Booker,Male,14,WA,2021-05-20,High Deductible,1.07
+M0000146,Barry,Johnson,Male,73,MA,2018-06-18,EPO,1.69
+M0000147,Casey,Neal,Female,85,PA,2018-10-10,High Deductible,2.14
+M0000148,Katrina,Barajas,Female,2,TN,2022-09-17,Medicare Advantage,0.79
+M0000149,Joshua,Kelley,Male,56,PA,2025-02-16,Medicare Advantage,0.67
+M0000150,John,Payne,Male,56,FL,2023-11-08,EPO,0.36
+M0000151,Victoria,Solis,Female,60,OH,2024-08-23,EPO,2.21
+M0000152,Abigail,Moore,Female,32,TN,2018-12-21,EPO,4.33
+M0000153,Amanda,Perry,Female,32,MA,2023-03-19,High Deductible,2.37
+M0000154,Theresa,Whitaker,Female,44,CA,2023-07-18,EPO,2.73
+M0000155,Steven,Chase,Male,63,NY,2021-12-24,EPO,0.64
+M0000156,Ariel,Chan,Female,36,MO,2024-09-07,EPO,1.62
+M0000157,Brendan,Myers,Male,67,NY,2018-12-17,PPO,2.02
+M0000158,Cassandra,Bennett,Female,63,NC,2020-09-11,Medicare Advantage,0.46
+M0000159,Courtney,Johnson,Female,58,MA,2018-03-12,HMO,3.35
+M0000160,Danielle,Salazar,Female,29,OH,2025-10-04,PPO,0.29
+M0000161,Jenny,Sanchez,Female,85,MI,2022-02-20,Medicare Advantage,3.01
+M0000162,Victoria,Rubio,Female,55,WA,2024-03-04,EPO,0.29
+M0000163,Kelly,Smith,Female,90,GA,2021-01-14,EPO,0.49
+M0000164,Sherri,Mcdowell,Female,30,TX,2020-02-28,EPO,1.64
+M0000165,Gerald,Freeman,Male,69,MA,2025-09-27,PPO,1.23
+M0000166,Francisco,Ramos,Male,28,WA,2023-06-07,EPO,0.85
+M0000167,Samantha,Jordan,Female,13,TN,2020-03-06,EPO,3.27
+M0000168,Todd,Hull,Male,47,FL,2021-05-23,HMO,0.37
+M0000169,Eric,Johnson,Male,36,CA,2018-08-12,High Deductible,1.03
+M0000170,Lindsay,Horn,Female,90,FL,2025-02-25,Medicare Advantage,1.78
+M0000171,Andre,Harris,Male,2,MI,2021-03-10,Medicare Advantage,1.44
+M0000172,Teresa,Brown,Female,57,PA,2020-01-26,HMO,0.69
+M0000173,Karen,Martin,Female,62,TX,2018-09-25,Medicare Advantage,0.71
+M0000174,Denise,Ewing,Female,10,MI,2025-01-22,HMO,2.12
+M0000175,Michael,Hood,Male,20,MA,2024-04-24,EPO,2.18
+M0000176,Dennis,Becker,Male,32,TX,2024-04-04,Medicare Advantage,1.47
+M0000177,Connor,Hayden,Male,67,OH,2023-01-20,Medicare Advantage,0.57
+M0000178,Anna,Todd,Female,76,OH,2021-06-04,High Deductible,0.73
+M0000179,Michael,Chandler,Male,79,WA,2019-02-11,PPO,1.15
+M0000180,Lee,Pearson,Male,34,AZ,2018-11-29,PPO,1.28
+M0000181,Joseph,King,Male,23,NC,2018-11-04,PPO,1.73
+M0000182,Craig,Tran,Male,53,GA,2025-09-24,High Deductible,0.99
+M0000183,Jennifer,May,Female,38,CA,2020-08-06,EPO,2.08
+M0000184,Elizabeth,Peterson,Female,90,TN,2023-02-03,HMO,2.07
+M0000185,Zachary,Vargas,Male,34,MA,2025-01-04,High Deductible,2.79
+M0000186,Danny,Hawkins,Male,55,TX,2024-02-09,PPO,1.19
+M0000187,Larry,Castillo,Male,35,TN,2019-08-06,HMO,1.48
+M0000188,Tristan,Shepherd,Male,22,MA,2021-06-13,High Deductible,1.05
+M0000189,Maria,Fowler,Female,57,TX,2023-04-04,EPO,0.57
+M0000190,Hayley,Grant,Female,35,NC,2024-01-21,Medicare Advantage,4.26
+M0000191,Claire,Martin,Female,11,MI,2018-06-13,Medicare Advantage,2.56
+M0000192,Natalie,Duke,Female,78,IL,2018-04-16,HMO,2.04
+M0000193,Robert,Thomas,Male,87,TN,2024-06-14,High Deductible,1.16
+M0000194,David,Miller,Male,87,TN,2021-01-08,High Deductible,0.53
+M0000195,John,Reed,Male,23,GA,2023-10-27,Medicare Advantage,2.29
+M0000196,Diane,Ramirez,Female,24,MI,2022-11-21,Medicare Advantage,1.04
+M0000197,Joshua,Foster,Male,61,PA,2022-07-31,EPO,1.58
+M0000198,Ashley,Mata,Female,86,TX,2019-10-21,EPO,0.73
+M0000199,Ashley,Boyd,Female,89,GA,2021-03-26,Medicare Advantage,1.4
+M0000200,Antonio,Chandler,Male,59,TX,2021-07-12,EPO,0.77
+M0000201,Kathleen,Stanley,Female,15,MA,2022-07-14,High Deductible,0.79
+M0000202,Gregory,Berry,Male,85,TN,2024-02-01,Medicare Advantage,1.39
+M0000203,Michelle,Byrd,Female,7,NY,2023-10-25,EPO,0.29
+M0000204,Michelle,Gibson,Female,81,GA,2018-07-31,PPO,0.3
+M0000205,Tanya,Castillo,Female,71,FL,2021-03-25,Medicare Advantage,0.63
+M0000206,Jamie,Martinez,Female,16,CA,2025-01-24,High Deductible,0.98
+M0000207,Eric,Santana,Male,21,IL,2024-03-06,HMO,2.13
+M0000208,Tina,Williams,Female,12,NY,2019-04-10,Medicare Advantage,1.03
+M0000209,Steven,Smith,Male,83,TN,2019-09-23,Medicare Advantage,1.15
+M0000210,Kathleen,Cain,Female,66,WA,2021-01-24,Medicare Advantage,0.92
+M0000211,Maria,Simmons,Female,61,NY,2023-02-14,High Deductible,1.48
+M0000212,John,White,Male,50,NY,2024-09-21,High Deductible,0.57
+M0000213,Jonathan,Mason,Male,9,IL,2022-08-27,EPO,1.07
+M0000214,Sara,Parks,Female,1,IL,2021-05-07,High Deductible,1.57
+M0000215,Mary,Duncan,Female,20,GA,2024-01-16,Medicare Advantage,1.38
+M0000216,Cathy,Woodward,Female,43,NC,2024-02-04,Medicare Advantage,1.18
+M0000217,Lynn,Williams,Female,42,TN,2020-02-12,PPO,1.19
+M0000218,Rachel,Sims,Female,30,TN,2022-08-10,HMO,1.68
+M0000219,Christina,Newman,Female,61,WA,2022-04-11,Medicare Advantage,4.39
+M0000220,Matthew,Meyers,Male,64,CA,2019-06-02,High Deductible,0.6
+M0000221,Kimberly,Clarke,Female,13,TN,2022-12-09,HMO,4.48
+M0000222,Christina,Bernard,Female,2,WA,2019-08-14,Medicare Advantage,0.58
+M0000223,Christopher,Cooke,Male,10,GA,2020-12-21,EPO,0.11
+M0000224,Janice,Lewis,Female,84,TX,2021-09-07,High Deductible,0.75
+M0000225,Christina,Wheeler,Female,41,AZ,2023-06-22,High Deductible,1.5
+M0000226,Tommy,Galloway,Male,80,TX,2020-08-19,EPO,3.82
+M0000227,Nicholas,Moore,Male,12,OH,2019-02-08,HMO,0.53
+M0000228,Marissa,Martinez,Female,22,WA,2021-05-11,HMO,1.67
+M0000229,Brandon,Schultz,Male,42,MA,2018-08-18,EPO,0.33
+M0000230,Haley,Tucker,Female,48,OH,2019-08-20,PPO,3.73
+M0000231,Michelle,Griffin,Female,73,AZ,2020-01-08,PPO,2.59
+M0000232,Andrew,Doyle,Male,11,MI,2022-04-16,High Deductible,0.79
+M0000233,Mario,Maldonado,Male,64,MO,2024-07-16,PPO,2.87
+M0000234,Jason,Sullivan,Male,60,AZ,2020-11-06,Medicare Advantage,1.07
+M0000235,Susan,Berg,Female,86,CA,2023-03-21,EPO,2.68
+M0000236,Kenneth,Powell,Male,10,GA,2021-11-16,High Deductible,1.17
+M0000237,Jessica,Blankenship,Female,82,OH,2025-09-28,EPO,1.21
+M0000238,Erica,Riley,Female,39,NY,2022-04-25,Medicare Advantage,0.81
+M0000239,James,Rodriguez,Male,31,OH,2024-05-31,EPO,1.82
+M0000240,Abigail,Johnston,Female,90,IL,2018-03-31,Medicare Advantage,1.28
+M0000241,Linda,Ramirez,Female,2,MI,2025-09-10,HMO,1.7
+M0000242,Jessica,Vincent,Female,37,MA,2020-07-31,High Deductible,0.26
+M0000243,Nicole,Butler,Female,29,AZ,2020-02-18,High Deductible,2.74
+M0000244,Molly,Farley,Female,87,MA,2025-05-24,PPO,3.2
+M0000245,Benjamin,Sloan,Male,81,AZ,2018-06-11,EPO,1.27
+M0000246,Jessica,Murphy,Female,5,MI,2022-02-03,PPO,4.2
+M0000247,Nicholas,Howard,Male,38,PA,2022-08-29,PPO,3.58
+M0000248,Jordan,Robbins,Male,17,MA,2024-01-19,EPO,1.85
+M0000249,Emily,Fletcher,Female,22,IL,2023-05-28,EPO,2.89
+M0000250,Jenna,Kaiser,Female,15,GA,2018-11-05,PPO,2.41
+M0000251,James,Rivera,Male,87,WA,2025-07-25,Medicare Advantage,0.19
+M0000252,Amy,Jackson,Female,12,MA,2022-06-05,HMO,0.94
+M0000253,Rebecca,Wilson,Female,69,TX,2023-02-06,EPO,1.94
+M0000254,Diana,Pennington,Female,75,OH,2025-02-28,EPO,3.34
+M0000255,David,Weaver,Male,87,NY,2023-04-16,HMO,0.31
+M0000256,Heather,Torres,Female,79,NY,2025-04-06,HMO,0.21
+M0000257,Samantha,Kelley,Female,90,IL,2025-04-13,Medicare Advantage,1.12
+M0000258,Steven,Reid,Male,18,CA,2018-06-02,EPO,0.12
+M0000259,Tina,Evans,Female,15,TX,2020-08-19,High Deductible,1.09
+M0000260,Randall,Martin,Male,50,GA,2022-02-28,High Deductible,1.53
+M0000261,Sarah,Murphy,Female,76,WA,2019-09-25,Medicare Advantage,0.51
+M0000262,David,Moreno,Male,63,MI,2022-07-30,EPO,1.11
+M0000263,Michael,Brooks,Male,89,PA,2020-06-08,Medicare Advantage,2.26
+M0000264,Melanie,Stark,Female,31,TN,2022-01-25,HMO,0.75
+M0000265,Cheryl,Kelly,Female,70,MO,2025-03-26,EPO,0.59
+M0000266,Robert,Carroll,Male,51,IL,2020-02-17,HMO,1.07
+M0000267,Bonnie,Huber,Female,12,AZ,2020-05-18,High Deductible,0.46
+M0000268,Reginald,Flores,Male,7,MA,2021-09-28,PPO,4.0
+M0000269,Michael,Hernandez,Male,73,NY,2018-10-09,High Deductible,1.2
+M0000270,Frank,Adams,Male,76,NY,2020-08-12,EPO,0.64
+M0000271,Edward,Burke,Male,77,CA,2021-02-09,PPO,1.37
+M0000272,Thomas,Rose,Male,70,IL,2019-12-16,HMO,1.07
+M0000273,Nicholas,Lambert,Male,17,CA,2022-01-07,PPO,0.98
+M0000274,Sheila,Moore,Female,3,FL,2020-12-22,HMO,0.75
+M0000275,Ryan,Irwin,Male,54,NC,2019-04-11,HMO,0.72
+M0000276,Jessica,Carter,Female,58,MA,2022-01-22,High Deductible,0.26
+M0000277,Patrick,Wiggins,Male,58,NC,2020-06-26,High Deductible,2.89
+M0000278,Travis,Hood,Male,85,NC,2021-05-20,Medicare Advantage,1.77
+M0000279,Henry,Cochran,Male,8,GA,2022-07-04,Medicare Advantage,1.47
+M0000280,Jason,Nelson,Male,63,WA,2022-12-22,HMO,1.05
+M0000281,Jose,Long,Male,42,MI,2019-08-31,HMO,0.5
+M0000282,Zachary,Jenkins,Male,36,MI,2025-02-06,High Deductible,0.61
+M0000283,Nancy,Martin,Female,49,MI,2023-12-14,EPO,0.3
+M0000284,Holly,Mcmahon,Female,65,MI,2022-10-29,HMO,0.67
+M0000285,William,Jackson,Male,84,AZ,2024-03-08,PPO,0.44
+M0000286,Chloe,Parker,Female,58,MO,2020-07-24,Medicare Advantage,3.45
+M0000287,Nicole,Cruz,Female,59,OH,2022-08-31,HMO,2.16
+M0000288,Kathleen,White,Female,55,PA,2025-06-17,EPO,1.24
+M0000289,Jessica,Graham,Female,20,AZ,2023-04-27,HMO,0.55
+M0000290,Brian,Johnson,Male,11,TX,2022-11-04,HMO,0.46
+M0000291,Melissa,White,Female,17,NC,2018-09-03,High Deductible,1.0
+M0000292,Megan,Horton,Female,86,TX,2022-08-10,EPO,2.22
+M0000293,Yolanda,Williams,Female,7,IL,2024-09-25,EPO,0.3
+M0000294,Elizabeth,Rollins,Female,14,MI,2023-09-10,PPO,1.75
+M0000295,Paul,Thompson,Male,85,GA,2020-07-07,HMO,0.67
+M0000296,Kathy,Ellison,Female,72,PA,2019-04-16,EPO,0.78
+M0000297,Justin,Carney,Male,55,TN,2024-04-16,High Deductible,1.21
+M0000298,David,Thompson,Male,78,MO,2025-05-18,EPO,0.57
+M0000299,Matthew,Myers,Male,24,IL,2025-11-18,EPO,0.96
+M0000300,Marie,Cooper,Female,45,CA,2020-01-14,PPO,0.52
+M0000301,Melinda,Galvan,Female,9,FL,2025-02-06,HMO,0.72
+M0000302,Spencer,Castillo,Male,68,NY,2022-03-21,Medicare Advantage,1.99
+M0000303,Katrina,Johnson,Female,44,FL,2022-02-24,EPO,1.26
+M0000304,Shelly,Blackburn,Female,73,MI,2018-12-14,HMO,1.99
+M0000305,George,Allen,Male,21,MA,2024-12-05,HMO,0.66
+M0000306,Jordan,Gay,Male,35,GA,2025-06-04,Medicare Advantage,1.76
+M0000307,Danielle,Newman,Female,78,GA,2022-08-24,EPO,0.23
+M0000308,Anthony,Moses,Male,66,TX,2021-11-14,Medicare Advantage,1.21
+M0000309,Jeremy,Jones,Male,37,AZ,2025-08-11,High Deductible,1.84
+M0000310,Rebecca,Ford,Female,68,AZ,2021-06-17,HMO,0.22
+M0000311,Michael,Wright,Male,51,MI,2018-08-13,HMO,0.67
+M0000312,Robert,Park,Male,39,NY,2019-07-17,EPO,1.21
+M0000313,Megan,Ryan,Female,42,TX,2018-02-01,Medicare Advantage,2.33
+M0000314,Deanna,Hampton,Female,23,FL,2022-04-07,High Deductible,0.72
+M0000315,Scott,Armstrong,Male,65,NC,2025-06-29,EPO,1.71
+M0000316,Andrew,Johnson,Male,51,TN,2018-06-23,Medicare Advantage,3.01
+M0000317,Scott,Taylor,Male,59,MO,2018-11-15,EPO,1.77
+M0000318,Amanda,Mitchell,Female,74,OH,2025-12-16,Medicare Advantage,0.99
+M0000319,Lacey,Thomas,Female,15,OH,2018-03-27,EPO,1.54
+M0000320,Jeffrey,Guerra,Male,80,GA,2025-09-25,EPO,0.7
+M0000321,Keith,Lopez,Male,56,TN,2019-03-10,PPO,1.25
+M0000322,Laurie,Hodges,Female,76,OH,2023-11-17,HMO,1.03
+M0000323,Holly,Whitehead,Female,40,WA,2021-10-22,PPO,1.5
+M0000324,Monica,Stephens,Female,22,TX,2023-09-22,HMO,0.83
+M0000325,Christopher,Velasquez,Male,45,PA,2025-03-28,PPO,1.56
+M0000326,David,Kelly,Male,14,FL,2020-11-14,PPO,0.83
+M0000327,Keith,Beard,Male,78,FL,2025-05-08,HMO,2.14
+M0000328,Brett,Zavala,Male,81,GA,2023-03-16,High Deductible,0.9
+M0000329,Stacey,Freeman,Female,88,MO,2024-05-01,High Deductible,0.12
+M0000330,Michelle,Walsh,Female,81,PA,2019-09-11,Medicare Advantage,0.47
+M0000331,Joseph,Turner,Male,61,GA,2025-01-30,EPO,1.18
+M0000332,Kayla,Joyce,Female,76,CA,2021-12-12,High Deductible,3.43
+M0000333,Ronald,Griffin,Male,40,GA,2023-01-26,HMO,2.09
+M0000334,Jason,Kennedy,Male,48,TN,2021-03-21,HMO,0.1
+M0000335,Oscar,Moore,Male,79,MI,2023-09-08,Medicare Advantage,0.28
+M0000336,April,Williams,Female,75,NC,2018-06-18,Medicare Advantage,2.54
+M0000337,Jeffrey,Clark,Male,42,MI,2023-05-03,High Deductible,1.84
+M0000338,Mark,Cunningham,Male,8,GA,2019-02-28,EPO,4.66
+M0000339,Joseph,Hayden,Male,65,AZ,2019-12-08,HMO,0.8
+M0000340,Samuel,Erickson,Male,57,GA,2023-11-17,High Deductible,0.55
+M0000341,Willie,Murray,Male,47,PA,2021-03-04,Medicare Advantage,1.23
+M0000342,Donna,Harvey,Female,44,AZ,2024-09-14,HMO,0.79
+M0000343,Andrea,Stevenson,Female,9,PA,2019-01-23,High Deductible,2.38
+M0000344,Lauren,Kramer,Female,37,IL,2025-05-13,High Deductible,0.76
+M0000345,John,Hicks,Male,43,TX,2024-07-14,PPO,0.94
+M0000346,Jennifer,Sims,Female,40,AZ,2025-10-31,Medicare Advantage,0.49
+M0000347,Jason,Snyder,Male,77,WA,2018-12-14,EPO,1.99
+M0000348,Brianna,Galloway,Female,83,MA,2021-09-07,PPO,0.52
+M0000349,Danny,Noble,Male,83,AZ,2022-10-01,High Deductible,1.58
+M0000350,Jennifer,Martin,Female,3,PA,2021-06-19,PPO,3.82
+M0000351,Chase,Miller,Male,44,MA,2023-06-15,PPO,0.18
+M0000352,Edward,Moore,Male,18,FL,2018-11-13,EPO,3.11
+M0000353,Eric,Brown,Male,65,MA,2024-01-20,High Deductible,1.44
+M0000354,Richard,Oliver,Male,85,PA,2024-12-06,PPO,0.42
+M0000355,Barbara,Ramos,Female,20,FL,2020-01-11,High Deductible,1.27
+M0000356,Edward,Robinson,Male,57,CA,2022-08-10,EPO,1.95
+M0000357,William,Davis,Male,57,MI,2021-03-13,Medicare Advantage,0.59
+M0000358,Gregory,Ochoa,Male,69,NY,2021-06-21,Medicare Advantage,1.65
+M0000359,Christopher,Riddle,Male,48,AZ,2024-05-25,Medicare Advantage,3.28
+M0000360,Sandra,Griffin,Female,37,MA,2022-04-14,High Deductible,0.76
+M0000361,Stephanie,Norton,Female,21,TN,2020-03-28,High Deductible,0.48
+M0000362,Stephen,Page,Male,33,CA,2025-03-11,Medicare Advantage,1.06
+M0000363,Anne,Thomas,Female,71,MO,2019-02-25,High Deductible,1.22
+M0000364,Randy,Wiggins,Male,37,TX,2019-10-19,EPO,2.46
+M0000365,Erica,Washington,Female,66,FL,2022-11-27,HMO,1.03
+M0000366,Dwayne,Mendoza,Male,58,MO,2021-12-02,HMO,0.82
+M0000367,Stacy,Holt,Female,7,OH,2023-08-19,EPO,0.47
+M0000368,Christopher,Doyle,Male,50,TX,2022-03-16,PPO,0.22
+M0000369,Christopher,Ward,Male,41,MO,2019-02-10,EPO,0.35
+M0000370,James,Lopez,Male,18,CA,2021-03-21,Medicare Advantage,0.34
+M0000371,Joshua,Simmons,Male,61,GA,2024-11-25,HMO,0.95
+M0000372,Steven,James,Male,3,IL,2020-06-02,PPO,0.27
+M0000373,Nicole,Morris,Female,15,MA,2021-03-26,PPO,1.12
+M0000374,Mallory,Stevens,Female,16,CA,2020-09-03,Medicare Advantage,3.76
+M0000375,Anne,Hernandez,Female,9,TX,2023-08-10,High Deductible,2.51
+M0000376,David,Sanders,Male,81,NC,2024-06-13,PPO,0.94
+M0000377,Michael,Byrd,Male,38,OH,2018-01-07,High Deductible,5.0
+M0000378,Morgan,Jones,Female,31,MI,2022-09-03,PPO,1.22
+M0000379,Edward,Bernard,Male,68,PA,2018-10-05,High Deductible,1.35
+M0000380,Kyle,Howard,Male,50,TN,2023-04-10,HMO,1.04
+M0000381,Paula,Hall,Female,48,IL,2018-03-08,EPO,1.14
+M0000382,Kenneth,Howard,Male,45,NY,2025-05-15,HMO,0.74
+M0000383,Dana,Cochran,Female,18,CA,2021-12-14,High Deductible,0.95
+M0000384,Brittany,Martinez,Female,83,FL,2025-09-05,Medicare Advantage,3.12
+M0000385,Lori,Reeves,Female,81,FL,2019-07-07,HMO,2.69
+M0000386,Victoria,Wagner,Female,5,IL,2020-04-05,HMO,0.12
+M0000387,Tyler,Moon,Male,6,PA,2021-06-24,High Deductible,0.3
+M0000388,Allison,Welch,Female,70,GA,2020-11-03,HMO,0.6
+M0000389,John,Harris,Male,37,PA,2018-07-15,EPO,2.23
+M0000390,Jane,Cuevas,Female,16,MA,2022-02-16,Medicare Advantage,2.73
+M0000391,Lisa,Sheppard,Female,57,MO,2022-05-03,EPO,1.95
+M0000392,Geoffrey,Garcia,Male,64,WA,2023-07-31,EPO,0.41
+M0000393,Brandy,Douglas,Female,11,WA,2022-10-05,HMO,0.75
+M0000394,Heather,Francis,Female,78,TN,2020-01-10,High Deductible,1.67
+M0000395,Terri,Franco,Female,42,TX,2018-11-24,EPO,0.96
+M0000396,Elizabeth,Caldwell,Female,40,GA,2024-10-04,Medicare Advantage,0.86
+M0000397,James,Banks,Male,89,GA,2021-12-10,Medicare Advantage,0.87
+M0000398,Michael,Hayes,Male,46,MI,2022-11-17,EPO,2.56
+M0000399,Christopher,Salazar,Male,10,AZ,2025-02-24,Medicare Advantage,1.79
+M0000400,Crystal,Trevino,Female,66,MA,2025-08-14,PPO,0.91
+M0000401,Ryan,Beck,Male,19,TN,2024-10-24,Medicare Advantage,1.49
+M0000402,Harold,Bennett,Male,17,TX,2020-08-24,EPO,0.36
+M0000403,Michelle,White,Female,50,MI,2018-05-13,High Deductible,0.76
+M0000404,Brandon,Roman,Male,87,GA,2022-02-28,EPO,2.39
+M0000405,Tina,Henry,Female,10,MI,2019-07-18,High Deductible,0.25
+M0000406,Valerie,Armstrong,Female,51,PA,2025-04-14,EPO,1.8
+M0000407,Caleb,Park,Male,15,CA,2020-02-02,Medicare Advantage,0.12
+M0000408,Evelyn,Silva,Female,72,TX,2020-12-08,EPO,3.47
+M0000409,Monique,Sellers,Female,28,MI,2021-03-15,Medicare Advantage,0.74
+M0000410,Garrett,Townsend,Male,16,FL,2018-10-31,Medicare Advantage,1.57
+M0000411,Ryan,Blanchard,Male,57,TX,2025-08-25,EPO,1.27
+M0000412,Susan,Campbell,Female,9,NC,2024-01-30,EPO,1.31
+M0000413,Kathleen,Hubbard,Female,21,WA,2025-12-16,PPO,1.47
+M0000414,Jody,Larsen,Female,66,NY,2019-05-13,PPO,0.2
+M0000415,Derrick,Gutierrez,Male,31,MA,2023-07-17,HMO,1.33
+M0000416,Sarah,Williams,Female,71,MI,2022-02-20,Medicare Advantage,1.01
+M0000417,Michael,Reid,Male,79,MO,2018-12-20,HMO,0.74
+M0000418,Kylie,Jones,Female,51,WA,2023-05-15,High Deductible,0.6
+M0000419,Megan,Le,Female,53,TN,2024-06-12,HMO,1.35
+M0000420,Eric,Hill,Male,41,AZ,2018-10-31,Medicare Advantage,0.49
+M0000421,Candace,Gonzales,Female,88,NC,2021-11-12,PPO,2.37
+M0000422,William,Herman,Male,17,OH,2023-08-22,HMO,1.65
+M0000423,Daniel,Ellis,Male,67,FL,2021-05-30,PPO,1.41
+M0000424,Michael,Johnson,Male,42,MO,2025-12-15,PPO,2.3
+M0000425,Brooke,Monroe,Female,67,MO,2021-03-09,HMO,0.17
+M0000426,Kimberly,Mills,Female,26,AZ,2024-03-06,EPO,0.35
+M0000427,William,Cain,Male,81,IL,2024-11-21,High Deductible,1.7
+M0000428,Alejandro,Arnold,Male,65,AZ,2019-11-22,High Deductible,0.63
+M0000429,John,Arias,Male,22,AZ,2025-01-01,High Deductible,0.7
+M0000430,Lisa,George,Female,73,CA,2018-04-27,HMO,0.3
+M0000431,Brandon,Sullivan,Male,83,MA,2024-06-20,EPO,0.49
+M0000432,David,Horton,Male,74,OH,2024-12-06,HMO,2.4
+M0000433,Whitney,Johnson,Female,81,NC,2021-04-01,EPO,1.67
+M0000434,Denise,Stewart,Female,32,MA,2025-09-06,Medicare Advantage,1.34
+M0000435,Karen,Adams,Female,59,TX,2025-09-21,HMO,0.72
+M0000436,Eugene,Madden,Male,57,OH,2023-06-07,Medicare Advantage,1.28
+M0000437,Glen,Miller,Male,44,MI,2019-08-12,EPO,2.54
+M0000438,Jennifer,Smith,Female,45,OH,2019-06-20,EPO,0.64
+M0000439,Michael,Grant,Male,41,NY,2023-03-26,HMO,1.14
+M0000440,Mary,Bailey,Female,58,NY,2019-08-01,HMO,3.61
+M0000441,Timothy,Williams,Male,38,OH,2024-11-25,Medicare Advantage,1.93
+M0000442,Andrew,Sanders,Male,21,TN,2021-09-03,High Deductible,0.73
+M0000443,Susan,Franco,Female,25,MA,2019-10-15,Medicare Advantage,1.82
+M0000444,Mary,Smith,Female,64,MO,2021-06-17,Medicare Advantage,0.25
+M0000445,Joe,Meza,Male,12,OH,2023-09-02,Medicare Advantage,1.1
+M0000446,Robert,Morgan,Male,28,MI,2021-12-16,HMO,1.82
+M0000447,Andrew,Cunningham,Male,37,GA,2024-09-13,Medicare Advantage,1.55
+M0000448,Anita,Perez,Female,69,CA,2019-03-17,Medicare Advantage,1.81
+M0000449,Craig,Jackson,Male,34,WA,2022-02-07,Medicare Advantage,2.09
+M0000450,Misty,Mason,Female,6,OH,2018-07-29,High Deductible,1.63
+M0000451,Eric,Harris,Male,47,NC,2021-03-28,HMO,1.6
+M0000452,Erica,Atkinson,Female,65,GA,2024-03-02,EPO,1.36
+M0000453,William,Mosley,Male,17,TX,2022-06-02,EPO,0.44
+M0000454,Ashley,Vaughan,Female,72,PA,2019-08-14,PPO,2.4
+M0000455,Barbara,Thomas,Female,65,CA,2018-07-05,HMO,1.13
+M0000456,Raymond,Kramer,Male,43,MA,2023-04-25,High Deductible,1.9
+M0000457,Erin,Rice,Female,20,MI,2023-10-13,PPO,2.24
+M0000458,Michelle,Klein,Female,79,PA,2019-10-28,Medicare Advantage,0.76
+M0000459,Tina,Hebert,Female,76,PA,2023-09-09,High Deductible,0.82
+M0000460,Sara,Espinoza,Female,73,IL,2023-04-30,HMO,0.91
+M0000461,Sherri,Chase,Female,43,AZ,2019-03-25,Medicare Advantage,2.71
+M0000462,Jacqueline,Marshall,Female,89,AZ,2018-04-20,High Deductible,0.53
+M0000463,Jessica,Robertson,Female,34,AZ,2024-06-27,High Deductible,3.02
+M0000464,Michael,Caldwell,Male,7,MI,2023-05-22,PPO,1.35
+M0000465,Sabrina,Nelson,Female,19,TN,2025-08-20,PPO,1.43
+M0000466,Jeremy,Shaw,Male,74,WA,2019-03-27,PPO,2.17
+M0000467,Robert,Stevens,Male,57,PA,2022-09-12,PPO,1.24
+M0000468,Elaine,Hughes,Female,89,NY,2022-08-08,High Deductible,2.42
+M0000469,Brittany,Lane,Female,8,WA,2019-07-20,High Deductible,0.76
+M0000470,Robert,Bautista,Male,72,PA,2025-06-05,Medicare Advantage,2.96
+M0000471,Ann,Miller,Female,41,FL,2023-02-26,High Deductible,0.81
+M0000472,Wendy,Cole,Female,70,PA,2025-07-31,EPO,3.03
+M0000473,Tanya,Harper,Female,25,NY,2021-02-16,High Deductible,0.83
+M0000474,Carol,Thornton,Female,29,IL,2021-03-29,PPO,0.93
+M0000475,Nancy,Johnson,Female,41,GA,2021-11-29,High Deductible,0.47
+M0000476,Traci,Miller,Female,37,TX,2024-06-06,High Deductible,0.6
+M0000477,Kelsey,Sheppard,Female,51,TN,2021-11-14,PPO,1.14
+M0000478,Lindsay,Leach,Female,6,IL,2018-11-20,EPO,1.39
+M0000479,Leslie,Olsen,Female,84,IL,2023-05-17,PPO,2.3
+M0000480,Andrew,Nelson,Male,69,IL,2024-04-21,EPO,0.98
+M0000481,Brandon,Hall,Male,14,MI,2024-07-31,PPO,1.55
+M0000482,Daniel,Stanley,Male,7,AZ,2023-12-16,PPO,1.32
+M0000483,Brian,Decker,Male,7,TX,2022-08-20,EPO,1.67
+M0000484,Nancy,Davis,Female,13,AZ,2019-07-18,HMO,0.68
+M0000485,William,Walsh,Male,53,AZ,2023-05-03,Medicare Advantage,0.75
+M0000486,Andrew,Powell,Male,37,PA,2021-03-15,HMO,0.68
+M0000487,Aaron,Schmidt,Male,84,MI,2020-08-09,High Deductible,2.6
+M0000488,Alfred,Dean,Male,23,OH,2019-12-22,HMO,2.98
+M0000489,Pam,Reynolds,Female,64,FL,2021-03-31,HMO,0.72
+M0000490,Todd,Hawkins,Male,39,MI,2024-10-04,HMO,0.74
+M0000491,Debra,Snyder,Female,37,GA,2025-03-11,High Deductible,1.84
+M0000492,Stacey,Lee,Female,18,TN,2023-08-28,Medicare Advantage,3.2
+M0000493,Robin,Foster,Female,25,MA,2019-04-07,EPO,3.66
+M0000494,Nicholas,Vargas,Male,59,AZ,2020-11-19,PPO,0.7
+M0000495,David,Brown,Male,44,MA,2021-04-23,High Deductible,0.85
+M0000496,Stephen,Carpenter,Male,23,MI,2025-03-01,Medicare Advantage,1.44
+M0000497,Melissa,Ortiz,Female,66,PA,2018-12-22,Medicare Advantage,1.5
+M0000498,Randy,Clark,Male,24,FL,2023-05-10,EPO,1.01
+M0000499,Steven,Sullivan,Male,1,IL,2022-04-21,PPO,0.58
+M0000500,Linda,Thornton,Female,35,PA,2021-05-21,High Deductible,1.14
+M0000501,John,Jackson,Male,34,AZ,2022-01-12,PPO,3.66
+M0000502,Adam,Phillips,Male,86,TX,2023-03-22,EPO,0.76
+M0000503,Justin,Valdez,Male,52,AZ,2023-08-21,EPO,1.38
+M0000504,Kent,Carpenter,Male,82,MO,2021-04-23,EPO,5.0
+M0000505,Jeffrey,Cook,Male,29,FL,2023-05-13,PPO,0.75
+M0000506,Kelly,Lynch,Female,78,PA,2022-08-31,High Deductible,1.9
+M0000507,Jamie,Campbell,Female,69,MA,2025-06-13,PPO,3.76
+M0000508,Matthew,Davidson,Male,88,MA,2024-09-06,HMO,1.79
+M0000509,Jennifer,Thompson,Female,68,WA,2022-01-21,HMO,2.48
+M0000510,Jeremy,Aguilar,Male,8,TN,2024-02-22,High Deductible,2.08
+M0000511,Scott,Martinez,Male,74,NC,2019-09-06,PPO,1.69
+M0000512,Elizabeth,Payne,Female,67,GA,2019-04-22,PPO,2.91
+M0000513,Theresa,Wheeler,Female,12,MO,2023-09-22,Medicare Advantage,1.86
+M0000514,Andrew,Phillips,Male,59,FL,2023-10-04,Medicare Advantage,1.02
+M0000515,Ashlee,Nixon,Female,73,CA,2024-04-07,Medicare Advantage,1.3
+M0000516,Debbie,Marquez,Female,3,OH,2020-11-08,HMO,1.53
+M0000517,Joshua,Gardner,Male,75,TX,2018-07-05,Medicare Advantage,0.85
+M0000518,Kimberly,Snyder,Female,90,TX,2024-01-26,HMO,1.35
+M0000519,Stephen,Daniel,Male,61,CA,2021-03-21,Medicare Advantage,1.21
+M0000520,Jose,Landry,Male,18,MA,2025-03-12,Medicare Advantage,1.85
+M0000521,Amanda,Adams,Female,49,GA,2022-03-27,Medicare Advantage,4.42
+M0000522,Kevin,Mayo,Male,88,AZ,2024-01-18,PPO,1.41
+M0000523,Erica,Mccarthy,Female,16,FL,2024-01-10,Medicare Advantage,3.25
+M0000524,David,Miller,Male,29,TN,2018-01-15,HMO,1.81
+M0000525,Heather,Buchanan,Female,60,AZ,2024-02-09,Medicare Advantage,1.34
+M0000526,Patricia,Shah,Female,30,NY,2023-03-02,EPO,0.81
+M0000527,John,Conner,Male,36,NY,2019-04-08,HMO,1.35
+M0000528,Heather,Hughes,Female,79,MA,2018-03-06,PPO,1.29
+M0000529,Stanley,Moreno,Male,9,TX,2024-08-29,HMO,0.64
+M0000530,Amanda,Foster,Female,77,AZ,2025-11-20,HMO,0.73
+M0000531,Colin,Berry,Male,6,OH,2022-12-03,PPO,1.54
+M0000532,Lance,Randolph,Male,8,FL,2023-08-26,EPO,3.23
+M0000533,Guy,Gonzalez,Male,74,PA,2024-06-23,High Deductible,1.11
+M0000534,Tina,Benson,Female,31,IL,2019-08-10,High Deductible,0.29
+M0000535,John,Vega,Male,53,IL,2021-02-01,HMO,0.47
+M0000536,Robert,Bell,Male,81,AZ,2022-10-16,High Deductible,1.93
+M0000537,Maria,Castro,Female,7,PA,2025-03-20,Medicare Advantage,0.35
+M0000538,Lisa,Taylor,Female,90,OH,2022-07-31,PPO,2.15
+M0000539,Selena,Hayden,Female,49,FL,2024-01-13,Medicare Advantage,1.86
+M0000540,Michael,Anderson,Male,29,IL,2025-12-08,PPO,1.08
+M0000541,Melissa,Bowers,Female,8,NC,2022-08-18,Medicare Advantage,0.65
+M0000542,David,Clark,Male,50,NY,2020-11-10,PPO,0.96
+M0000543,Jacqueline,Yu,Female,83,TX,2023-01-17,EPO,1.51
+M0000544,Steven,Mendez,Male,69,WA,2020-02-20,HMO,0.36
+M0000545,Kim,Li,Female,49,AZ,2024-10-13,High Deductible,3.02
+M0000546,Kyle,Ramirez,Male,10,NY,2024-08-03,High Deductible,1.5
+M0000547,Jeffery,Allen,Male,62,NY,2021-09-25,EPO,1.63
+M0000548,Jaime,Simpson,Male,28,MO,2020-02-18,HMO,1.85
+M0000549,Tiffany,Jimenez,Female,32,WA,2024-10-11,PPO,2.83
+M0000550,Brittany,Cervantes,Female,31,NC,2021-08-10,EPO,1.35
+M0000551,Brooke,Williams,Female,60,NC,2025-04-11,EPO,1.93
+M0000552,Tammy,Frank,Female,34,PA,2023-10-02,Medicare Advantage,0.66
+M0000553,Dorothy,Clark,Female,13,MA,2023-04-08,EPO,3.67
+M0000554,Robert,Dickson,Male,48,PA,2022-08-23,HMO,1.29
+M0000555,Sean,Green,Male,19,CA,2020-12-04,High Deductible,0.65
+M0000556,Courtney,Gould,Female,38,FL,2020-03-14,EPO,0.81
+M0000557,Julian,Thomas,Male,49,MI,2020-10-03,Medicare Advantage,0.16
+M0000558,Jody,Lee,Female,33,MA,2023-06-25,Medicare Advantage,0.8
+M0000559,Katherine,Thomas,Female,22,WA,2021-12-13,PPO,0.1
+M0000560,John,Gibson,Male,70,GA,2020-01-24,High Deductible,2.03
+M0000561,Gary,Moore,Male,68,CA,2018-11-01,HMO,1.59
+M0000562,William,Leonard,Male,53,FL,2025-01-27,PPO,0.49
+M0000563,Nicholas,Walker,Male,20,CA,2020-06-14,High Deductible,1.12
+M0000564,Kimberly,Young,Female,48,CA,2024-12-05,High Deductible,1.16
+M0000565,Traci,Gonzalez,Female,85,GA,2018-03-06,HMO,0.4
+M0000566,Christine,Garcia,Female,2,CA,2023-12-09,EPO,0.98
+M0000567,Stephanie,Juarez,Female,3,NC,2025-10-29,Medicare Advantage,1.19
+M0000568,James,Sullivan,Male,14,MO,2019-01-30,High Deductible,0.96
+M0000569,Christian,Pena,Male,31,NY,2024-12-13,High Deductible,0.65
+M0000570,Nicole,Walker,Female,46,IL,2022-06-14,HMO,0.48
+M0000571,Gabrielle,Haney,Female,52,GA,2024-05-03,PPO,0.93
+M0000572,James,Brown,Male,39,AZ,2018-11-27,HMO,0.72
+M0000573,James,Walsh,Male,52,OH,2022-03-25,High Deductible,1.76
+M0000574,Julie,Curtis,Female,8,AZ,2018-02-08,PPO,2.94
+M0000575,Chase,Horne,Male,64,TN,2022-11-13,EPO,2.22
+M0000576,Eric,Luna,Male,68,MO,2018-06-24,PPO,1.22
+M0000577,Nathaniel,Lawrence,Male,89,MO,2024-05-10,Medicare Advantage,0.67
+M0000578,Regina,Salazar,Female,6,MO,2018-11-01,EPO,2.18
+M0000579,Brian,Dunn,Male,23,MO,2021-07-12,HMO,1.84
+M0000580,Jason,Smith,Male,76,FL,2025-12-29,Medicare Advantage,2.81
+M0000581,Mark,Miller,Male,39,FL,2024-04-28,PPO,1.35
+M0000582,Robin,Tyler,Female,87,MO,2024-01-24,EPO,3.54
+M0000583,Peggy,Leblanc,Female,18,MA,2025-09-24,HMO,1.35
+M0000584,Jessica,Dickson,Female,7,TX,2022-11-26,PPO,0.67
+M0000585,Steven,Herrera,Male,44,MI,2024-11-19,High Deductible,0.78
+M0000586,Lisa,Rogers,Female,42,CA,2025-02-10,EPO,1.71
+M0000587,Amy,Martin,Female,63,NY,2021-12-28,High Deductible,0.72
+M0000588,Michelle,Ellis,Female,56,FL,2025-08-16,High Deductible,3.53
+M0000589,Haley,Keith,Female,11,MA,2024-12-08,EPO,1.61
+M0000590,Michael,Joseph,Male,10,TX,2021-01-02,PPO,1.2
+M0000591,Jennifer,Brown,Female,82,FL,2022-05-15,EPO,1.28
+M0000592,Sarah,Gregory,Female,14,TX,2018-01-22,EPO,0.95
+M0000593,Danielle,Fernandez,Female,47,MA,2021-01-09,HMO,0.22
+M0000594,Willie,Elliott,Male,12,FL,2022-11-01,Medicare Advantage,0.78
+M0000595,Beth,Oliver,Female,14,CA,2019-01-03,EPO,3.25
+M0000596,James,Griffin,Male,77,MI,2021-08-21,Medicare Advantage,1.38
+M0000597,Matthew,Newman,Male,38,OH,2022-05-08,HMO,2.39
+M0000598,Jack,Hayes,Male,74,NC,2019-11-26,Medicare Advantage,2.44
+M0000599,Mark,Clark,Male,18,IL,2021-05-18,EPO,1.13
+M0000600,Gail,Wells,Female,19,TX,2019-11-16,Medicare Advantage,1.86
+M0000601,Angela,Lopez,Female,54,IL,2023-06-07,HMO,0.24
+M0000602,Christina,Garcia,Female,33,NY,2025-01-04,Medicare Advantage,3.07
+M0000603,Glenn,Bonilla,Male,59,TX,2019-07-09,EPO,2.91
+M0000604,Sean,Becker,Male,51,PA,2024-12-15,Medicare Advantage,1.67
+M0000605,Erica,White,Female,57,PA,2022-10-30,High Deductible,1.42
+M0000606,Jason,Russo,Male,39,PA,2024-10-06,PPO,1.14
+M0000607,Robin,Macias,Female,41,FL,2022-06-20,EPO,2.58
+M0000608,Erin,Farrell,Female,89,AZ,2023-07-05,High Deductible,2.01
+M0000609,Joseph,Chambers,Male,42,OH,2021-02-22,Medicare Advantage,0.87
+M0000610,Sara,Davidson,Female,15,MO,2024-04-28,PPO,0.42
+M0000611,Nathan,Jenkins,Male,88,MA,2024-03-03,HMO,0.34
+M0000612,Alison,Jacobson,Female,27,GA,2021-04-08,HMO,2.56
+M0000613,Elizabeth,Gordon,Female,87,GA,2019-07-25,EPO,1.12
+M0000614,Howard,Fuentes,Male,33,AZ,2019-09-24,Medicare Advantage,1.65
+M0000615,Kristina,Lee,Female,10,GA,2024-09-15,Medicare Advantage,1.24
+M0000616,Maria,Green,Female,69,NC,2025-10-04,Medicare Advantage,0.35
+M0000617,Jamie,Espinoza,Male,47,WA,2024-01-09,High Deductible,0.25
+M0000618,Michael,Ferguson,Male,14,MA,2020-10-13,EPO,0.82
+M0000619,Jonathan,Hunter,Male,83,MI,2018-07-01,High Deductible,0.88
+M0000620,Meredith,Fisher,Female,43,MA,2022-10-30,HMO,0.88
+M0000621,Daniel,Reyes,Male,13,IL,2020-06-28,High Deductible,0.9
+M0000622,Gregory,Yates,Male,58,PA,2022-05-22,Medicare Advantage,4.23
+M0000623,Bryan,Stevenson,Male,45,CA,2023-06-01,HMO,2.37
+M0000624,Tiffany,Russell,Female,54,MO,2018-12-18,HMO,1.4
+M0000625,Keith,Coleman,Male,45,IL,2021-11-06,Medicare Advantage,1.1
+M0000626,Adam,Bishop,Male,67,GA,2021-11-27,Medicare Advantage,1.13
+M0000627,Dwayne,Hutchinson,Male,57,WA,2025-10-24,Medicare Advantage,1.96
+M0000628,Lisa,Mills,Female,9,IL,2018-07-03,HMO,1.1
+M0000629,Christopher,Stafford,Male,44,AZ,2019-03-24,PPO,2.21
+M0000630,Michael,Golden,Male,67,FL,2024-03-10,PPO,1.51
+M0000631,Jennifer,Rodriguez,Female,72,OH,2023-03-08,PPO,4.25
+M0000632,Kelli,Miller,Female,81,FL,2020-02-03,Medicare Advantage,1.05
+M0000633,Dana,Rowe,Female,4,WA,2024-11-20,PPO,2.48
+M0000634,Ashley,Hunter,Female,76,OH,2022-05-12,HMO,0.46
+M0000635,Jeffrey,Peck,Male,27,IL,2025-11-22,HMO,0.69
+M0000636,Chris,Vaughn,Male,69,FL,2022-02-07,EPO,3.89
+M0000637,Kristopher,Tate,Male,59,TX,2020-12-10,Medicare Advantage,2.14
+M0000638,Charlotte,Jones,Female,77,OH,2024-11-08,Medicare Advantage,1.67
+M0000639,Jason,Cunningham,Male,45,PA,2023-02-19,High Deductible,4.97
+M0000640,Arthur,Nguyen,Male,87,WA,2021-05-03,High Deductible,1.12
+M0000641,Timothy,Clark,Male,87,FL,2021-07-06,HMO,2.48
+M0000642,Joshua,Phillips,Male,40,TX,2020-01-20,EPO,2.6
+M0000643,Mark,Ryan,Male,66,OH,2022-09-10,High Deductible,3.35
+M0000644,Jose,Murphy,Male,74,OH,2022-09-29,PPO,0.41
+M0000645,Sharon,Spears,Female,82,NC,2025-10-11,PPO,1.11
+M0000646,Douglas,Griffith,Male,63,IL,2019-07-29,PPO,1.49
+M0000647,Angel,Blackwell,Female,58,MI,2018-08-08,EPO,3.32
+M0000648,Joshua,Rogers,Male,63,FL,2020-03-10,Medicare Advantage,1.63
+M0000649,Bailey,Rodgers,Female,53,AZ,2023-07-08,Medicare Advantage,2.61
+M0000650,Andrea,Ross,Female,63,FL,2018-12-05,High Deductible,0.37
+M0000651,Jeffrey,Lee,Male,29,IL,2018-05-14,EPO,0.92
+M0000652,James,Delacruz,Male,69,IL,2019-11-20,Medicare Advantage,2.9
+M0000653,Jaime,Davies,Female,71,NC,2019-04-09,High Deductible,1.02
+M0000654,Peter,Sanchez,Male,35,MA,2024-02-03,EPO,1.18
+M0000655,Adam,Evans,Male,57,NC,2020-06-14,Medicare Advantage,3.28
+M0000656,Robert,Nixon,Male,84,MA,2020-10-10,EPO,0.56
+M0000657,Donald,Berg,Male,58,IL,2021-11-28,HMO,0.68
+M0000658,Crystal,Mann,Female,16,MA,2020-08-28,PPO,0.33
+M0000659,Tara,Riley,Female,79,AZ,2022-10-20,PPO,3.37
+M0000660,Fernando,Hudson,Male,27,TN,2020-04-27,HMO,2.34
+M0000661,Mary,White,Female,69,IL,2024-09-10,High Deductible,2.3
+M0000662,Christopher,Gonzales,Male,42,WA,2021-04-13,EPO,0.9
+M0000663,Karen,Smith,Female,66,MO,2025-08-14,HMO,0.31
+M0000664,Dennis,Cabrera,Male,53,MO,2018-08-31,EPO,0.22
+M0000665,Patrick,Young,Male,90,TN,2019-06-28,PPO,2.92
+M0000666,James,Montgomery,Male,42,TN,2020-10-10,Medicare Advantage,1.75
+M0000667,Sharon,Holmes,Female,19,MI,2025-02-03,EPO,2.0
+M0000668,Carrie,Lynch,Female,49,GA,2018-11-06,HMO,1.44
+M0000669,Leslie,Farrell,Female,66,WA,2021-02-13,EPO,0.61
+M0000670,Catherine,Owen,Female,63,PA,2024-07-11,HMO,0.93
+M0000671,Charles,Hall,Male,59,AZ,2025-06-13,EPO,0.48
+M0000672,John,Schaefer,Male,69,OH,2020-06-11,Medicare Advantage,0.43
+M0000673,Daniel,Greene,Male,64,IL,2021-08-15,EPO,2.21
+M0000674,Jenny,Martin,Female,71,MI,2019-06-19,High Deductible,0.25
+M0000675,Kristin,King,Female,44,MO,2025-08-27,HMO,0.48
+M0000676,Walter,Blevins,Male,13,AZ,2023-02-26,HMO,0.98
+M0000677,Hector,Copeland,Male,21,GA,2023-02-13,HMO,1.26
+M0000678,Katherine,Ashley,Female,26,WA,2019-06-25,EPO,0.33
+M0000679,Richard,Young,Male,36,TX,2025-05-05,EPO,1.61
+M0000680,Claudia,Gates,Female,11,PA,2025-06-14,PPO,1.38
+M0000681,Charles,Rodriguez,Male,51,AZ,2021-06-05,PPO,2.88
+M0000682,Brittney,Mccullough,Female,84,TX,2025-11-22,HMO,1.28
+M0000683,Aaron,Barrett,Male,28,GA,2018-11-16,PPO,1.73
+M0000684,Michael,Green,Male,67,AZ,2022-12-28,HMO,0.64
+M0000685,John,Mendoza,Male,90,PA,2019-05-09,Medicare Advantage,0.66
+M0000686,Samuel,Washington,Male,62,TX,2020-07-26,Medicare Advantage,0.36
+M0000687,Philip,Duran,Male,14,TX,2021-07-07,EPO,0.65
+M0000688,Kim,Evans,Female,18,OH,2019-06-30,PPO,0.92
+M0000689,Kyle,Wright,Male,68,MI,2018-02-04,High Deductible,2.7
+M0000690,Andrew,Willis,Male,57,PA,2020-05-22,PPO,0.56
+M0000691,Amy,Kline,Female,79,AZ,2022-12-18,PPO,4.38
+M0000692,Richard,Adams,Male,13,FL,2019-05-20,High Deductible,1.84
+M0000693,Cynthia,Baker,Female,45,OH,2021-07-12,PPO,1.58
+M0000694,James,Elliott,Male,36,AZ,2018-12-12,PPO,1.21
+M0000695,Jane,Jordan,Female,89,CA,2025-05-20,EPO,1.04
+M0000696,Ricardo,Sanders,Male,67,MI,2023-09-19,PPO,0.73
+M0000697,Emily,Crosby,Female,38,AZ,2018-08-12,PPO,0.31
+M0000698,Jennifer,Floyd,Female,50,TX,2020-09-14,Medicare Advantage,0.58
+M0000699,David,Russell,Male,68,MO,2018-02-19,EPO,3.36
+M0000700,Kelly,Austin,Female,17,OH,2024-05-17,Medicare Advantage,1.76
+M0000701,Rebecca,Wright,Female,70,AZ,2019-12-09,Medicare Advantage,3.34
+M0000702,Martin,Hunt,Male,3,MI,2018-10-04,HMO,0.72
+M0000703,Jennifer,Berry,Female,28,CA,2018-09-05,Medicare Advantage,0.47
+M0000704,Crystal,Hernandez,Female,81,WA,2023-08-15,Medicare Advantage,1.2
+M0000705,Julie,Walters,Female,90,OH,2018-12-04,High Deductible,0.6
+M0000706,Jeffrey,Drake,Male,36,TX,2021-06-23,HMO,1.39
+M0000707,Gary,Coleman,Male,20,NC,2021-08-31,Medicare Advantage,0.25
+M0000708,Alexander,Vega,Male,40,WA,2022-11-27,PPO,0.13
+M0000709,Scott,Melendez,Male,32,TX,2022-11-15,HMO,1.54
+M0000710,Brenda,Clark,Female,79,MI,2018-08-14,EPO,3.42
+M0000711,Chad,Garcia,Male,16,CA,2025-12-09,PPO,1.59
+M0000712,Gregory,Torres,Male,21,GA,2021-11-21,High Deductible,1.75
+M0000713,Kimberly,Johnson,Female,22,PA,2019-06-04,EPO,1.24
+M0000714,Edward,Hudson,Male,4,PA,2022-10-25,EPO,1.33
+M0000715,Kirk,Joseph,Male,34,WA,2024-06-19,HMO,0.3
+M0000716,Stephanie,Bryant,Female,59,NC,2022-01-15,HMO,0.62
+M0000717,Courtney,Beck,Female,73,FL,2022-02-15,PPO,2.68
+M0000718,Stacey,Jones,Female,14,MO,2024-06-08,HMO,0.9
+M0000719,Dale,Payne,Male,66,CA,2018-06-30,HMO,2.64
+M0000720,Brandon,Richard,Male,6,GA,2022-01-30,Medicare Advantage,1.3
+M0000721,Ryan,Vasquez,Male,23,MO,2018-05-25,High Deductible,1.35
+M0000722,Crystal,Wolfe,Female,29,PA,2020-10-13,Medicare Advantage,0.91
+M0000723,Jessica,Ellis,Female,35,TN,2018-11-16,High Deductible,1.93
+M0000724,Stephanie,Gallegos,Female,16,NC,2025-07-20,HMO,2.26
+M0000725,Joe,Dunlap,Male,29,MA,2023-10-14,HMO,0.59
+M0000726,Valerie,Jackson,Female,9,MO,2023-03-21,EPO,0.33
+M0000727,Olivia,White,Female,42,TX,2024-03-15,Medicare Advantage,0.17
+M0000728,Douglas,Burns,Male,48,NY,2021-04-09,High Deductible,1.69
+M0000729,Mary,Daniels,Female,80,NY,2023-03-16,EPO,1.55
+M0000730,Laura,Scott,Female,26,WA,2024-02-17,PPO,5.0
+M0000731,Christopher,Nunez,Male,1,MO,2022-08-07,HMO,1.24
+M0000732,Gary,Carter,Male,70,PA,2025-02-17,HMO,1.08
+M0000733,Terri,Zhang,Female,1,MA,2025-05-16,Medicare Advantage,1.43
+M0000734,Cynthia,Fuller,Female,14,NY,2023-12-11,PPO,1.48
+M0000735,Julia,Stephenson,Female,63,CA,2019-08-07,EPO,1.02
+M0000736,Miguel,Quinn,Male,6,MO,2020-08-06,High Deductible,0.61
+M0000737,Marie,Murphy,Female,90,MO,2022-03-06,Medicare Advantage,1.19
+M0000738,Ryan,Owen,Male,75,TX,2023-09-02,PPO,1.16
+M0000739,Sandra,Thomas,Female,10,MI,2024-05-14,HMO,1.14
+M0000740,Kayla,Burns,Female,85,FL,2020-08-27,EPO,2.07
+M0000741,Christina,White,Female,41,MO,2022-05-29,EPO,1.18
+M0000742,Jennifer,Montgomery,Female,58,IL,2020-08-14,HMO,0.34
+M0000743,Carl,Collins,Male,18,MA,2024-07-22,HMO,0.7
+M0000744,Javier,Ross,Male,14,FL,2023-01-16,Medicare Advantage,1.01
+M0000745,Theresa,Brown,Female,53,TX,2024-01-05,EPO,1.22
+M0000746,Michael,Montes,Male,58,IL,2023-03-13,EPO,1.71
+M0000747,Christopher,Spencer,Male,12,FL,2025-09-11,EPO,1.23
+M0000748,Robert,Brock,Male,28,TN,2021-09-04,PPO,0.14
+M0000749,Kyle,Lutz,Male,32,PA,2022-06-12,High Deductible,0.38
+M0000750,Ryan,Williams,Male,87,IL,2020-12-01,PPO,1.8
+M0000751,Casey,Meyers,Male,52,TN,2023-01-27,High Deductible,0.98
+M0000752,Kyle,Lawson,Male,13,GA,2019-02-22,PPO,1.31
+M0000753,Paul,Mcmahon,Male,2,CA,2020-06-29,PPO,0.89
+M0000754,Jeffrey,Contreras,Male,52,PA,2025-09-12,HMO,0.7
+M0000755,Brenda,Anderson,Female,10,CA,2018-09-22,PPO,0.91
+M0000756,Denise,Ellison,Female,17,TX,2021-09-20,HMO,1.32
+M0000757,Bruce,Stevenson,Male,60,CA,2019-11-20,High Deductible,1.17
+M0000758,Lindsey,Garcia,Female,51,GA,2018-05-01,Medicare Advantage,2.25
+M0000759,Crystal,Jones,Female,23,PA,2020-05-29,PPO,0.27
+M0000760,Jenny,Hall,Female,36,GA,2019-09-01,HMO,0.32
+M0000761,Alex,Schmitt,Male,83,IL,2023-08-06,Medicare Advantage,0.98
+M0000762,Sharon,Carter,Female,8,TX,2021-02-19,Medicare Advantage,1.73
+M0000763,Jake,Bailey,Male,54,NY,2025-03-17,High Deductible,2.0
+M0000764,Charles,Jones,Male,81,MA,2024-02-05,HMO,0.72
+M0000765,Katherine,Higgins,Female,46,GA,2024-02-09,Medicare Advantage,0.1
+M0000766,Monica,Foster,Female,73,NC,2021-08-10,Medicare Advantage,0.74
+M0000767,Alexis,Barrera,Female,24,CA,2021-07-30,High Deductible,1.56
+M0000768,Kenneth,Jones,Male,4,MO,2021-02-24,HMO,1.15
+M0000769,Deborah,Patton,Female,68,PA,2024-07-20,PPO,1.77
+M0000770,Joseph,Skinner,Male,13,NY,2025-05-14,PPO,2.62
+M0000771,Rebecca,Kemp,Female,69,TN,2018-08-18,PPO,1.03
+M0000772,Donna,Bowen,Female,46,MO,2019-12-13,PPO,0.81
+M0000773,Curtis,Bright,Male,76,PA,2025-10-28,EPO,0.54
+M0000774,Andrew,Hardy,Male,90,PA,2024-05-14,High Deductible,0.31
+M0000775,Paul,Richardson,Male,73,NY,2023-07-10,High Deductible,0.23
+M0000776,Patricia,Davis,Female,23,GA,2018-06-05,HMO,0.66
+M0000777,Tony,Flores,Male,30,MI,2020-06-15,HMO,2.38
+M0000778,Jennifer,Nelson,Female,1,PA,2024-11-20,PPO,1.89
+M0000779,Jeffrey,Castillo,Male,44,WA,2019-12-28,EPO,0.78
+M0000780,Christian,Lara,Male,3,FL,2024-07-30,PPO,4.4
+M0000781,Brad,Bird,Male,68,TN,2022-02-03,HMO,0.7
+M0000782,Stephanie,Brown,Female,85,OH,2024-07-28,HMO,2.78
+M0000783,Marilyn,Garza,Female,39,PA,2019-07-13,PPO,3.22
+M0000784,Jennifer,Evans,Female,82,GA,2025-04-13,EPO,1.63
+M0000785,Justin,Carroll,Male,72,WA,2024-11-18,EPO,0.66
+M0000786,Kevin,Sullivan,Male,86,MI,2019-12-20,Medicare Advantage,0.87
+M0000787,Jessica,Powers,Female,89,IL,2019-06-06,PPO,1.34
+M0000788,Patrick,Burnett,Male,90,MI,2022-05-23,High Deductible,0.32
+M0000789,Daniel,Rogers,Male,24,MI,2021-07-27,High Deductible,0.49
+M0000790,Michael,Smith,Male,82,MI,2019-03-03,Medicare Advantage,0.45
+M0000791,Ronald,Brown,Male,43,WA,2018-11-15,PPO,1.72
+M0000792,Melissa,Washington,Female,41,FL,2025-02-18,HMO,2.6
+M0000793,Gloria,Miller,Female,58,CA,2020-12-22,PPO,1.94
+M0000794,Kurt,Long,Male,89,TX,2021-12-06,EPO,2.32
+M0000795,Eric,Price,Male,1,CA,2022-04-30,Medicare Advantage,0.61
+M0000796,Tiffany,Nelson,Female,22,MO,2022-08-23,Medicare Advantage,0.9
+M0000797,Stacey,Perry,Female,45,NC,2022-03-18,HMO,0.95
+M0000798,Teresa,Jackson,Female,74,AZ,2025-09-15,PPO,1.63
+M0000799,Michael,Johnston,Male,58,TX,2018-05-17,EPO,0.68
+M0000800,Robert,Brandt,Male,41,IL,2019-03-05,HMO,2.22
+M0000801,Brittany,Wheeler,Female,22,MO,2022-03-18,PPO,3.16
+M0000802,Francisco,Knight,Male,71,MO,2019-01-17,EPO,1.69
+M0000803,Sonya,Barnett,Female,4,OH,2025-05-01,PPO,0.87
+M0000804,Amber,Miller,Female,21,CA,2019-02-19,EPO,0.56
+M0000805,John,Griffith,Male,25,OH,2025-10-26,High Deductible,0.45
+M0000806,Lisa,Pineda,Female,85,IL,2021-05-03,PPO,0.14
+M0000807,Michael,Wilson,Male,7,OH,2024-05-30,High Deductible,0.98
+M0000808,Whitney,Duran,Female,20,CA,2022-01-17,HMO,0.93
+M0000809,Kristi,Steele,Female,12,IL,2025-06-04,High Deductible,2.13
+M0000810,Angel,Marshall,Female,26,TX,2018-04-16,PPO,0.72
+M0000811,Scott,Hall,Male,82,IL,2018-12-02,Medicare Advantage,1.02
+M0000812,Christian,Rojas,Male,40,MA,2022-06-17,Medicare Advantage,1.44
+M0000813,Teresa,Nguyen,Female,85,IL,2019-01-09,High Deductible,1.67
+M0000814,Kristin,Jackson,Female,24,PA,2022-04-12,EPO,1.96
+M0000815,Jeffrey,Guzman,Male,58,CA,2020-12-14,Medicare Advantage,1.34
+M0000816,Cassandra,Wilson,Female,34,NY,2021-01-05,High Deductible,0.34
+M0000817,Raymond,Rodriguez,Male,20,MA,2025-10-23,HMO,1.57
+M0000818,Jeffrey,Pitts,Male,86,PA,2024-01-27,Medicare Advantage,0.67
+M0000819,Kevin,Escobar,Male,71,CA,2022-05-05,High Deductible,2.68
+M0000820,Cynthia,Dickson,Female,69,AZ,2023-04-29,High Deductible,1.19
+M0000821,Eric,Tate,Male,61,IL,2018-11-20,Medicare Advantage,1.4
+M0000822,Benjamin,Espinoza,Male,65,MI,2023-10-18,High Deductible,5.0
+M0000823,Aaron,Thompson,Male,16,MA,2023-01-14,PPO,1.99
+M0000824,Christopher,Garcia,Male,28,MA,2020-02-29,PPO,1.55
+M0000825,Matthew,Torres,Male,55,TX,2025-08-30,Medicare Advantage,1.05
+M0000826,Ralph,West,Male,81,FL,2024-09-03,EPO,0.37
+M0000827,Jill,Montes,Female,9,TX,2022-05-09,High Deductible,0.99
+M0000828,Pamela,James,Female,71,PA,2021-02-05,High Deductible,0.55
+M0000829,Crystal,Smith,Female,2,MA,2025-11-08,High Deductible,3.42
+M0000830,Jennifer,Rhodes,Female,15,OH,2019-09-05,PPO,1.56
+M0000831,Todd,Horn,Male,14,MI,2019-02-18,EPO,2.62
+M0000832,Christine,Doyle,Female,53,IL,2022-04-18,Medicare Advantage,0.7
+M0000833,Colleen,Ortega,Female,5,FL,2021-02-02,Medicare Advantage,0.59
+M0000834,Peter,Park,Male,80,MI,2025-08-20,Medicare Advantage,1.86
+M0000835,Charles,Jackson,Male,51,MO,2021-09-19,PPO,0.53
+M0000836,George,Ford,Male,61,MO,2021-01-05,EPO,0.81
+M0000837,Michael,Salas,Male,44,TN,2021-05-26,EPO,3.53
+M0000838,Melissa,Williams,Female,63,TN,2025-10-22,HMO,0.84
+M0000839,William,Moore,Male,18,IL,2022-12-20,EPO,0.3
+M0000840,Tammy,Moreno,Female,54,MI,2025-03-29,HMO,0.19
+M0000841,Ricardo,Hamilton,Male,57,NY,2022-07-26,Medicare Advantage,0.26
+M0000842,Jennifer,White,Female,8,NC,2019-10-14,HMO,2.72
+M0000843,Becky,Kelly,Female,65,OH,2019-07-10,High Deductible,0.74
+M0000844,Michael,Thomas,Male,23,NY,2020-04-02,HMO,5.0
+M0000845,Ian,Wright,Male,5,GA,2018-07-27,EPO,3.19
+M0000846,Anthony,Ware,Male,36,PA,2023-03-17,High Deductible,4.08
+M0000847,Heather,Lucero,Female,82,MO,2019-05-23,HMO,2.36
+M0000848,Devin,Mays,Male,48,GA,2024-08-30,Medicare Advantage,1.79
+M0000849,James,Hill,Male,61,MI,2024-03-08,EPO,0.57
+M0000850,Heather,Cole,Female,21,TN,2020-11-25,HMO,1.16
+M0000851,Erica,Brown,Female,4,OH,2018-07-23,PPO,1.92
+M0000852,Roger,Day,Male,29,AZ,2020-07-11,PPO,2.26
+M0000853,Kelsey,Brown,Female,84,OH,2023-10-04,HMO,0.41
+M0000854,William,Jackson,Male,61,MO,2019-06-26,PPO,1.0
+M0000855,Michael,Allen,Male,29,IL,2024-10-27,EPO,1.09
+M0000856,Lisa,Hall,Female,55,MO,2022-03-23,EPO,1.06
+M0000857,Maureen,Parrish,Female,33,NY,2023-03-27,EPO,0.46
+M0000858,Jessica,Valdez,Female,75,TX,2018-01-31,High Deductible,3.77
+M0000859,Susan,Massey,Female,72,AZ,2024-08-29,High Deductible,0.97
+M0000860,Elizabeth,Clements,Female,39,AZ,2019-03-19,Medicare Advantage,0.5
+M0000861,Daniel,Branch,Male,44,IL,2025-03-08,EPO,3.83
+M0000862,Beverly,Little,Female,34,AZ,2025-12-22,EPO,3.19
+M0000863,Sean,Holmes,Male,20,NC,2020-09-11,HMO,1.3
+M0000864,Mary,Collier,Female,85,PA,2025-08-20,PPO,0.79
+M0000865,Andrew,Larson,Male,84,GA,2021-04-25,EPO,0.24
+M0000866,Kristin,Hicks,Female,52,OH,2018-05-25,High Deductible,1.7
+M0000867,Steven,Bradley,Male,44,WA,2025-12-31,PPO,0.75
+M0000868,Jennifer,Brown,Female,86,PA,2023-09-09,EPO,1.14
+M0000869,Jason,Hughes,Male,85,MO,2024-04-05,PPO,3.61
+M0000870,Monica,Jackson,Female,13,GA,2019-06-09,EPO,0.7
+M0000871,Caleb,Hanson,Male,88,MO,2021-10-06,HMO,1.64
+M0000872,Christopher,Jackson,Male,46,NY,2021-06-11,Medicare Advantage,2.0
+M0000873,Elizabeth,Valdez,Female,48,IL,2024-07-26,EPO,2.66
+M0000874,Kaylee,Walker,Female,16,GA,2018-08-08,High Deductible,1.08
+M0000875,Michael,Compton,Male,61,MO,2020-03-07,High Deductible,0.99
+M0000876,Wayne,Horton,Male,88,OH,2023-12-11,EPO,0.97
+M0000877,Jennifer,Robertson,Female,7,TN,2019-09-10,PPO,1.53
+M0000878,Jacob,Brown,Male,44,OH,2024-05-21,Medicare Advantage,3.1
+M0000879,Kyle,Meyer,Male,41,TN,2020-01-09,HMO,0.94
+M0000880,Sarah,Walsh,Female,43,AZ,2019-12-26,EPO,0.1
+M0000881,Gary,Armstrong,Male,1,GA,2021-01-25,PPO,2.16
+M0000882,Michael,Hall,Male,74,MA,2019-10-11,Medicare Advantage,1.23
+M0000883,Frank,White,Male,17,MI,2022-11-12,Medicare Advantage,1.7
+M0000884,Holly,Brooks,Female,55,GA,2022-04-20,HMO,0.25
+M0000885,Nicholas,Trujillo,Male,69,NY,2022-03-09,HMO,0.75
+M0000886,Kathryn,Davis,Female,68,NY,2018-03-15,HMO,2.04
+M0000887,Ryan,Torres,Male,29,WA,2021-11-11,EPO,0.36
+M0000888,Robert,Baker,Male,14,OH,2023-08-24,High Deductible,1.64
+M0000889,Sarah,Guerrero,Female,22,TX,2018-07-07,EPO,1.13
+M0000890,Kimberly,Mcbride,Female,59,WA,2023-11-02,High Deductible,0.62
+M0000891,Megan,Krause,Female,56,MO,2025-09-14,PPO,0.58
+M0000892,Tamara,Ortega,Female,63,PA,2020-02-11,PPO,0.47
+M0000893,Leslie,Thomas,Female,3,NY,2020-07-07,PPO,1.22
+M0000894,Darrell,Torres,Male,3,MI,2023-08-29,PPO,1.33
+M0000895,William,Clark,Male,47,WA,2025-04-18,HMO,0.87
+M0000896,Sandra,Warner,Female,82,IL,2023-12-31,High Deductible,0.44
+M0000897,Jeremy,Mcintyre,Male,77,CA,2025-06-04,HMO,1.61
+M0000898,Paul,Reed,Male,7,WA,2019-04-20,Medicare Advantage,2.19
+M0000899,Nicole,Sharp,Female,49,TX,2024-02-20,EPO,1.82
+M0000900,Michelle,Reed,Female,90,FL,2020-04-21,HMO,4.19
+M0000901,April,Thomas,Female,54,AZ,2019-02-18,High Deductible,1.01
+M0000902,Carrie,Gomez,Female,80,MI,2025-11-10,PPO,2.9
+M0000903,Amber,Nelson,Female,14,NC,2024-12-05,HMO,0.67
+M0000904,Laura,Burton,Female,15,MA,2019-03-12,Medicare Advantage,0.58
+M0000905,Scott,Leblanc,Male,78,NY,2020-12-13,High Deductible,1.28
+M0000906,Jeffrey,Williams,Male,46,WA,2022-08-06,EPO,3.34
+M0000907,Frank,Contreras,Male,6,NC,2023-07-27,PPO,0.92
+M0000908,Jennifer,Moore,Female,43,NY,2018-01-12,HMO,0.25
+M0000909,Antonio,Walker,Male,15,TN,2024-06-09,Medicare Advantage,2.16
+M0000910,Robert,Reid,Male,12,MA,2023-09-27,HMO,1.1
+M0000911,Richard,Martinez,Male,33,AZ,2020-08-04,Medicare Advantage,1.46
+M0000912,Donna,Herrera,Female,34,GA,2018-07-25,HMO,0.61
+M0000913,Robert,Alvarez,Male,6,TN,2021-04-05,EPO,1.27
+M0000914,Sarah,Murphy,Female,55,WA,2019-04-20,HMO,0.29
+M0000915,Vincent,Moody,Male,2,TN,2019-07-21,PPO,3.81
+M0000916,Carol,Page,Female,46,MO,2022-11-28,High Deductible,2.44
+M0000917,Andrea,Jackson,Female,12,PA,2021-11-04,PPO,1.23
+M0000918,William,Herrera,Male,52,OH,2023-02-13,EPO,2.12
+M0000919,Stacy,Mccarty,Female,89,TN,2023-05-13,Medicare Advantage,0.68
+M0000920,Gary,Doyle,Male,15,FL,2025-10-22,HMO,2.37
+M0000921,Justin,Nelson,Male,14,OH,2024-08-16,Medicare Advantage,0.89
+M0000922,Mary,Taylor,Female,24,MI,2022-04-05,EPO,0.84
+M0000923,Carlos,Harper,Male,88,MO,2019-06-20,Medicare Advantage,0.5
+M0000924,Aimee,Mclaughlin,Female,15,MO,2022-08-12,Medicare Advantage,1.59
+M0000925,David,Williams,Male,9,IL,2025-05-06,EPO,1.19
+M0000926,Tony,Porter,Male,87,NC,2024-06-19,High Deductible,2.96
+M0000927,Gabriel,Russell,Male,86,TN,2021-10-17,High Deductible,0.45
+M0000928,Thomas,Cruz,Male,56,AZ,2020-10-15,Medicare Advantage,1.6
+M0000929,Sherri,Malone,Female,85,AZ,2025-03-12,Medicare Advantage,2.6
+M0000930,Andrew,Mahoney,Male,72,MO,2024-11-15,HMO,1.35
+M0000931,Jeffery,Gonzalez,Male,83,MO,2019-10-05,High Deductible,0.88
+M0000932,Ashley,Duffy,Female,64,TN,2019-11-09,HMO,1.33
+M0000933,Victoria,Knox,Female,42,NY,2021-09-17,EPO,2.81
+M0000934,Jacob,Vaughan,Male,65,NY,2024-03-04,Medicare Advantage,2.81
+M0000935,Maureen,Jones,Female,31,TX,2023-02-24,Medicare Advantage,1.06
+M0000936,Cheryl,Lester,Female,12,TN,2023-08-04,Medicare Advantage,2.78
+M0000937,Melissa,Moody,Female,16,GA,2025-04-30,HMO,1.15
+M0000938,Brandon,Watkins,Male,52,OH,2018-05-27,High Deductible,2.1
+M0000939,Justin,Barrett,Male,12,MA,2024-10-10,High Deductible,1.73
+M0000940,Samantha,Malone,Female,66,NC,2020-04-27,Medicare Advantage,0.85
+M0000941,Tina,Bennett,Female,47,TN,2018-08-11,PPO,0.52
+M0000942,Victoria,Nelson,Female,43,NC,2024-12-13,High Deductible,2.65
+M0000943,Tammy,Ayers,Female,85,PA,2023-01-28,HMO,3.15
+M0000944,Bobby,Watson,Male,85,NY,2018-01-09,EPO,1.57
+M0000945,Rhonda,Wilson,Female,82,MA,2021-04-10,High Deductible,1.14
+M0000946,Mary,Wilson,Female,90,TX,2018-07-07,PPO,0.39
+M0000947,Emily,Campbell,Female,18,TN,2022-08-04,HMO,2.6
+M0000948,Christy,Smith,Female,79,NY,2020-02-08,HMO,1.44
+M0000949,Kelly,Travis,Female,28,GA,2020-02-20,EPO,0.95
+M0000950,Joshua,Kaiser,Male,54,CA,2025-02-06,High Deductible,2.14
+M0000951,Paul,Sexton,Male,58,GA,2025-05-21,High Deductible,0.32
+M0000952,Alex,Hunt,Male,64,CA,2023-12-13,HMO,0.48
+M0000953,Karen,Davis,Female,75,GA,2023-09-14,PPO,0.66
+M0000954,Eric,Johnson,Male,17,TX,2022-05-06,High Deductible,1.7
+M0000955,Sydney,Singleton,Female,65,MO,2022-04-25,Medicare Advantage,1.34
+M0000956,Jeffrey,Grant,Male,36,OH,2021-11-05,EPO,1.84
+M0000957,Kiara,Martin,Female,18,FL,2022-08-18,High Deductible,2.48
+M0000958,Margaret,Kennedy,Female,90,NC,2021-07-09,High Deductible,1.89
+M0000959,Kenneth,Brock,Male,26,NY,2024-12-31,EPO,3.86
+M0000960,Krista,Hughes,Female,87,FL,2025-12-19,PPO,2.48
+M0000961,Renee,Zavala,Female,15,MA,2021-12-13,High Deductible,1.06
+M0000962,Melissa,Garner,Female,75,MI,2025-06-25,Medicare Advantage,0.75
+M0000963,Veronica,Powell,Female,55,MA,2018-02-22,High Deductible,1.09
+M0000964,Kevin,Turner,Male,4,OH,2019-08-19,HMO,1.93
+M0000965,Nicholas,Burgess,Male,26,IL,2019-10-22,EPO,0.82
+M0000966,Natasha,Sanchez,Female,19,TN,2018-09-12,EPO,1.97
+M0000967,John,Hamilton,Male,70,CA,2022-01-09,Medicare Advantage,1.82
+M0000968,Steven,Roberts,Male,79,TN,2025-07-29,High Deductible,0.51
+M0000969,Justin,Luna,Male,83,NC,2022-05-12,PPO,2.45
+M0000970,Alexis,Nunez,Female,89,AZ,2018-07-12,Medicare Advantage,1.53
+M0000971,Monica,Hinton,Female,54,MA,2025-09-07,EPO,3.74
+M0000972,Robert,Compton,Male,2,WA,2020-10-26,PPO,1.15
+M0000973,Sherry,Stone,Female,29,MO,2025-02-08,EPO,0.91
+M0000974,Bradley,Barron,Male,25,IL,2023-01-13,PPO,0.45
+M0000975,Justin,Moran,Male,24,FL,2023-10-06,HMO,0.44
+M0000976,Candice,Gallegos,Female,6,OH,2021-02-17,High Deductible,2.25
+M0000977,Melissa,Hernandez,Female,17,FL,2024-07-20,EPO,3.5
+M0000978,Kevin,Carlson,Male,43,GA,2025-12-16,PPO,1.07
+M0000979,Christopher,Garcia,Male,20,MO,2021-08-14,High Deductible,1.02
+M0000980,Benjamin,Walker,Male,81,MI,2025-06-04,EPO,1.23
+M0000981,Amy,Peck,Female,74,NC,2022-01-06,HMO,2.56
+M0000982,Lisa,Rocha,Female,68,NY,2020-01-24,High Deductible,0.51
+M0000983,Kyle,Payne,Male,65,FL,2022-08-31,High Deductible,1.4
+M0000984,Tiffany,Jennings,Female,12,PA,2020-06-25,PPO,2.29
+M0000985,Sharon,Jensen,Female,43,PA,2021-04-17,PPO,1.68
+M0000986,Rhonda,Alvarez,Female,72,TN,2025-04-13,HMO,0.1
+M0000987,Jeffrey,Green,Male,86,PA,2022-12-31,PPO,1.89
+M0000988,Daniel,Wood,Male,6,AZ,2021-08-07,Medicare Advantage,1.69
+M0000989,Donald,Reed,Male,50,IL,2024-01-22,EPO,2.9
+M0000990,Paul,Mason,Male,67,TN,2022-03-16,High Deductible,3.31
+M0000991,Samantha,Medina,Female,63,CA,2021-04-29,PPO,2.8
+M0000992,Elizabeth,Clark,Female,66,TX,2019-01-29,PPO,1.24
+M0000993,Omar,Hogan,Male,81,TX,2020-05-13,PPO,0.24
+M0000994,Nancy,Hart,Female,14,NY,2024-01-12,Medicare Advantage,1.01
+M0000995,Brett,Shea,Male,88,FL,2018-04-08,Medicare Advantage,1.21
+M0000996,Michelle,Molina,Female,5,TX,2018-10-28,HMO,3.47
+M0000997,Roger,Simon,Male,33,NC,2018-10-16,High Deductible,0.62
+M0000998,Shane,Jordan,Male,34,OH,2022-05-09,Medicare Advantage,0.33
+M0000999,Judy,Flores,Female,56,PA,2018-03-11,Medicare Advantage,0.82
+M0001000,Ryan,Mason,Male,69,CA,2025-03-12,High Deductible,0.65

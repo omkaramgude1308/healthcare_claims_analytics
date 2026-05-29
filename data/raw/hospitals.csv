@@ -1,0 +1,76 @@
+hospital_id,hospital_name,state,region
+H00001,Clay Inc Medical Center,NC,South
+H00002,"Jackson, Wilson and Jackson Medical Center",CA,West
+H00003,Smith-Aguilar Medical Center,WA,West
+H00004,"Mcpherson, Glover and Jones Medical Center",MO,Midwest
+H00005,Smith-Ford Medical Center,GA,South
+H00006,"Swanson, Duran and Howell Medical Center",MA,Northeast
+H00007,"Barr, Little and Johnson Medical Center",GA,South
+H00008,Smith Ltd Medical Center,IL,Midwest
+H00009,Webb Ltd Medical Center,CA,West
+H00010,"Rogers, Gomez and Phelps Medical Center",MA,Northeast
+H00011,White and Sons Medical Center,OH,Midwest
+H00012,"Smith, Wilson and Mcmahon Medical Center",MA,Northeast
+H00013,"Vargas, Hall and Torres Medical Center",IL,Midwest
+H00014,"Brown, Marshall and Baker Medical Center",MI,Midwest
+H00015,Sanchez-White Medical Center,NY,Northeast
+H00016,Craig Inc Medical Center,MA,Northeast
+H00017,Franklin PLC Medical Center,CA,West
+H00018,"Ali, Pacheco and Howard Medical Center",NC,South
+H00019,Thomas-Gonzalez Medical Center,PA,Northeast
+H00020,"Kramer, Bennett and Hampton Medical Center",NY,Northeast
+H00021,Singh-Montgomery Medical Center,OH,Midwest
+H00022,Murphy-Mcgee Medical Center,MO,Midwest
+H00023,Hart-Pace Medical Center,NC,South
+H00024,"Hicks, Franco and Martin Medical Center",OH,Midwest
+H00025,"Russell, Dickson and Ball Medical Center",OH,Midwest
+H00026,Durham PLC Medical Center,NY,Northeast
+H00027,"Jones, Jefferson and Phillips Medical Center",FL,South
+H00028,Hernandez-Mata Medical Center,WA,West
+H00029,"Porter, Ellis and Stewart Medical Center",WA,West
+H00030,Baldwin-Hoffman Medical Center,AZ,West
+H00031,"Johnson, Perez and Wilson Medical Center",OH,Midwest
+H00032,Day Inc Medical Center,TN,South
+H00033,Sweeney-Harris Medical Center,OH,Midwest
+H00034,Berg PLC Medical Center,NY,Northeast
+H00035,Miller Inc Medical Center,IL,Midwest
+H00036,"Cross, Juarez and Nguyen Medical Center",TX,South
+H00037,Allen-Rice Medical Center,OH,Midwest
+H00038,Ford-Cruz Medical Center,AZ,West
+H00039,"Garcia, Massey and Jones Medical Center",NY,Northeast
+H00040,Hernandez LLC Medical Center,NC,South
+H00041,Martinez-Rios Medical Center,MA,Northeast
+H00042,Barton-Moon Medical Center,MA,Northeast
+H00043,"Watkins, Garcia and Gonzalez Medical Center",MO,Midwest
+H00044,Anderson-Stevenson Medical Center,MI,Midwest
+H00045,Harris-Thompson Medical Center,MA,Northeast
+H00046,"Boyd, Houston and Marquez Medical Center",WA,West
+H00047,"Mercer, Fisher and Morris Medical Center",AZ,West
+H00048,Sullivan-Wright Medical Center,IL,Midwest
+H00049,Wilson LLC Medical Center,IL,Midwest
+H00050,Anderson Ltd Medical Center,AZ,West
+H00051,"Duran, Munoz and Murphy Medical Center",WA,West
+H00052,English Inc Medical Center,NC,South
+H00053,Bowers and Sons Medical Center,MA,Northeast
+H00054,Hill-Gordon Medical Center,IL,Midwest
+H00055,Rivera and Sons Medical Center,OH,Midwest
+H00056,Lopez-Sullivan Medical Center,NY,Northeast
+H00057,Edwards and Sons Medical Center,TN,South
+H00058,"Barnes, Williams and Lucas Medical Center",TX,South
+H00059,Mason PLC Medical Center,FL,South
+H00060,Peck and Sons Medical Center,FL,South
+H00061,"Benjamin, Chandler and Goodwin Medical Center",IL,Midwest
+H00062,Johnson-Rios Medical Center,TX,South
+H00063,Ellis Group Medical Center,AZ,West
+H00064,"Howell, Potts and Roberts Medical Center",GA,South
+H00065,Chase and Sons Medical Center,MI,Midwest
+H00066,"Glover, Barrera and Nguyen Medical Center",GA,South
+H00067,Dickerson-Foster Medical Center,IL,Midwest
+H00068,"Wagner, Garcia and Baxter Medical Center",WA,West
+H00069,Brown-White Medical Center,MI,Midwest
+H00070,Brown PLC Medical Center,GA,South
+H00071,Butler-Short Medical Center,NY,Northeast
+H00072,Burke and Sons Medical Center,PA,Northeast
+H00073,"Sandoval, Fields and Hess Medical Center",CA,West
+H00074,Noble-Jones Medical Center,FL,South
+H00075,"Vazquez, Thompson and Jones Medical Center",CA,West

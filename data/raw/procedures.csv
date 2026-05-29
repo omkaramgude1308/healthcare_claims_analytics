@@ -1,0 +1,11 @@
+procedure_code,procedure_description,procedure_category
+99213,Office visit established patient,Office Visit
+99214,Office visit moderate complexity,Office Visit
+93000,Electrocardiogram,Cardiology
+80053,Comprehensive metabolic panel,Lab
+73721,MRI lower extremity,Imaging
+71046,Chest X-ray,Imaging
+45378,Colonoscopy,Surgery
+97110,Therapeutic exercises,Therapy
+36415,Blood draw,Lab
+12001,Simple wound repair,Emergency

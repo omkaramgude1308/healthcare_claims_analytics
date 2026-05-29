@@ -1,0 +1,251 @@
+provider_id,provider_name,specialty,state,network_status
+P000001,"Chang, Mooney and Calderon Health",Cardiology,MA,In Network
+P000002,Miller PLC Health,Primary Care,WA,Out of Network
+P000003,Christian-Stone Health,Oncology,MO,In Network
+P000004,"Watson, Jackson and Jordan Health",Dermatology,MA,In Network
+P000005,Davies-Lam Health,Endocrinology,TX,In Network
+P000006,Mays and Sons Health,Radiology,OH,In Network
+P000007,"Jenkins, Hamilton and Williams Health",Primary Care,GA,In Network
+P000008,"Miller, Lewis and Obrien Health",Emergency Medicine,FL,In Network
+P000009,"Nguyen, Banks and Gibson Health",Pediatrics,IL,Out of Network
+P000010,Rodriguez-Reid Health,Orthopedics,IL,In Network
+P000011,Jackson LLC Health,Oncology,CA,In Network
+P000012,"Jensen, Harvey and Duncan Health",Pediatrics,FL,In Network
+P000013,"Martin, Cobb and Collins Health",Primary Care,MI,In Network
+P000014,"Russell, Wilson and Hudson Health",Pediatrics,NC,Out of Network
+P000015,Le PLC Health,Dermatology,NY,In Network
+P000016,Malone-Christian Health,Oncology,NY,In Network
+P000017,Rodriguez-Rodriguez Health,Pediatrics,FL,In Network
+P000018,Sanchez-Schmitt Health,Emergency Medicine,MI,Out of Network
+P000019,"Garcia, Thompson and Hunt Health",Emergency Medicine,TX,In Network
+P000020,"Sullivan, Crawford and Stuart Health",Endocrinology,TN,In Network
+P000021,Arroyo Group Health,Pediatrics,GA,In Network
+P000022,Morrow PLC Health,Cardiology,IL,In Network
+P000023,Griffith Inc Health,Dermatology,TX,In Network
+P000024,Dyer-Mason Health,Endocrinology,GA,Out of Network
+P000025,"Miller, King and Gonzalez Health",Oncology,FL,In Network
+P000026,Rosales Ltd Health,Emergency Medicine,TX,In Network
+P000027,"Barron, Johnson and Greer Health",Cardiology,MO,In Network
+P000028,Hill-Oliver Health,Radiology,GA,In Network
+P000029,Martinez Group Health,Dermatology,WA,In Network
+P000030,Jacobs Ltd Health,Endocrinology,MI,In Network
+P000031,Mcconnell Inc Health,Oncology,OH,In Network
+P000032,"Chavez, Anderson and Lindsey Health",Oncology,NY,In Network
+P000033,Trevino-Hogan Health,Neurology,IL,Out of Network
+P000034,"Lewis, Burgess and Wilkerson Health",Orthopedics,AZ,In Network
+P000035,"Ortiz, Calderon and Martinez Health",Radiology,GA,In Network
+P000036,Allen PLC Health,Dermatology,GA,In Network
+P000037,"Brooks, Brown and Graham Health",Orthopedics,AZ,In Network
+P000038,Cook Inc Health,Dermatology,TN,Out of Network
+P000039,Walker-Wood Health,Pediatrics,NY,In Network
+P000040,Vazquez-Mitchell Health,Cardiology,WA,In Network
+P000041,"Martin, Flynn and Brown Health",Primary Care,TN,In Network
+P000042,"Morales, Rodriguez and Deleon Health",Primary Care,TN,In Network
+P000043,"Torres, Benitez and Townsend Health",Neurology,MA,In Network
+P000044,Jones-Miller Health,Primary Care,NC,In Network
+P000045,Brown and Sons Health,Pediatrics,GA,In Network
+P000046,Bell-Gonzalez Health,Orthopedics,PA,In Network
+P000047,Lee-Simpson Health,Endocrinology,WA,Out of Network
+P000048,Cruz-Rush Health,Orthopedics,GA,In Network
+P000049,"Nelson, Phillips and Petersen Health",Cardiology,OH,In Network
+P000050,"Vega, Smith and Suarez Health",Primary Care,AZ,In Network
+P000051,Gallegos LLC Health,Endocrinology,AZ,In Network
+P000052,Rodriguez-Willis Health,Pediatrics,FL,In Network
+P000053,"Diaz, Thompson and Clark Health",Orthopedics,MI,Out of Network
+P000054,"Joseph, Turner and Whitehead Health",Orthopedics,WA,In Network
+P000055,Hall-Aguilar Health,Oncology,CA,In Network
+P000056,Simpson Inc Health,Radiology,NY,In Network
+P000057,"Hahn, Rubio and Reeves Health",Oncology,NY,In Network
+P000058,"Williamson, Rodriguez and Wilson Health",Emergency Medicine,NC,Out of Network
+P000059,Simpson-Carlson Health,Oncology,OH,In Network
+P000060,Willis-Wallace Health,Radiology,MO,In Network
+P000061,"Morales, Wallace and Lowe Health",Oncology,TX,In Network
+P000062,"Johnson, Gomez and Patterson Health",Pediatrics,AZ,Out of Network
+P000063,"Campbell, Boyle and Gross Health",Dermatology,MI,In Network
+P000064,"Nichols, Gibbs and Beck Health",Orthopedics,OH,In Network
+P000065,"Stephens, Bishop and Graham Health",Oncology,MI,In Network
+P000066,"Mitchell, Jenkins and Kim Health",Cardiology,NC,In Network
+P000067,Cruz Ltd Health,Emergency Medicine,NC,In Network
+P000068,Johnson LLC Health,Oncology,GA,In Network
+P000069,Morales and Sons Health,Endocrinology,CA,In Network
+P000070,George-Hernandez Health,Orthopedics,GA,In Network
+P000071,Allen Inc Health,Cardiology,NC,In Network
+P000072,Simmons-Donovan Health,Emergency Medicine,FL,In Network
+P000073,White-Chen Health,Oncology,MI,In Network
+P000074,Bean Group Health,Cardiology,AZ,In Network
+P000075,"Glass, Patrick and Moore Health",Oncology,WA,In Network
+P000076,"Wright, Kennedy and Armstrong Health",Radiology,GA,In Network
+P000077,"Walker, Weeks and Castro Health",Orthopedics,AZ,Out of Network
+P000078,Washington-Garcia Health,Primary Care,NY,In Network
+P000079,Vargas LLC Health,Endocrinology,MI,In Network
+P000080,"Perez, Davis and Price Health",Pediatrics,CA,Out of Network
+P000081,Griffin LLC Health,Orthopedics,CA,In Network
+P000082,Phelps Inc Health,Orthopedics,NC,Out of Network
+P000083,"Carter, Smith and Meyer Health",Endocrinology,MI,In Network
+P000084,Potts and Sons Health,Dermatology,TX,In Network
+P000085,"Whitehead, Erickson and Solis Health",Endocrinology,GA,Out of Network
+P000086,Sparks Ltd Health,Orthopedics,NY,Out of Network
+P000087,Wood LLC Health,Endocrinology,FL,In Network
+P000088,"Berry, Williams and Rodriguez Health",Orthopedics,MI,In Network
+P000089,Watson PLC Health,Dermatology,FL,In Network
+P000090,Allison-Long Health,Oncology,MO,In Network
+P000091,"Haynes, Atkins and Barnes Health",Endocrinology,TX,In Network
+P000092,"Osborn, Singleton and Jimenez Health",Neurology,FL,In Network
+P000093,"Sandoval, Ryan and Ware Health",Emergency Medicine,NC,Out of Network
+P000094,"Torres, Roberts and Phelps Health",Pediatrics,AZ,In Network
+P000095,Vance and Sons Health,Orthopedics,MI,In Network
+P000096,Collins Group Health,Radiology,MO,In Network
+P000097,Taylor-Sellers Health,Primary Care,MO,In Network
+P000098,Dudley LLC Health,Pediatrics,MA,In Network
+P000099,"Randolph, Brown and Thomas Health",Radiology,AZ,In Network
+P000100,Brown-Cruz Health,Endocrinology,NC,Out of Network
+P000101,"Kelly, Nelson and Malone Health",Neurology,NC,In Network
+P000102,Johnson and Sons Health,Primary Care,WA,In Network
+P000103,Jones-Glass Health,Emergency Medicine,MA,In Network
+P000104,Owen and Sons Health,Neurology,PA,In Network
+P000105,"Jacobs, Perez and Williams Health",Endocrinology,TX,In Network
+P000106,Yates Group Health,Dermatology,GA,In Network
+P000107,Ramos Ltd Health,Cardiology,IL,In Network
+P000108,Terry-Heath Health,Pediatrics,OH,In Network
+P000109,"Jimenez, Ross and Ray Health",Primary Care,WA,In Network
+P000110,"Mendoza, Gonzales and Stevens Health",Primary Care,MI,In Network
+P000111,"Jones, Ferguson and Glass Health",Pediatrics,CA,In Network
+P000112,Brandt Inc Health,Emergency Medicine,WA,In Network
+P000113,"Meyer, Jackson and Wu Health",Neurology,PA,In Network
+P000114,Parker Group Health,Neurology,AZ,In Network
+P000115,Mccoy PLC Health,Dermatology,TN,In Network
+P000116,Smith-English Health,Endocrinology,PA,In Network
+P000117,Perry-Ellis Health,Neurology,MA,In Network
+P000118,"Porter, Roach and Jones Health",Pediatrics,MA,In Network
+P000119,Meadows-Mitchell Health,Orthopedics,PA,In Network
+P000120,Mason-Williams Health,Radiology,IL,Out of Network
+P000121,Mcdonald PLC Health,Endocrinology,PA,In Network
+P000122,Mendez-Williams Health,Neurology,WA,In Network
+P000123,Cross LLC Health,Cardiology,WA,In Network
+P000124,"Johnson, Lewis and Marshall Health",Orthopedics,TX,In Network
+P000125,"Walker, Taylor and Koch Health",Neurology,MA,In Network
+P000126,Franco-Watts Health,Pediatrics,MI,In Network
+P000127,Davis-Griffin Health,Primary Care,FL,In Network
+P000128,"Clark, Brewer and Kim Health",Primary Care,MA,In Network
+P000129,"Marshall, Barajas and Diaz Health",Orthopedics,GA,Out of Network
+P000130,"Anderson, Hayes and Meyer Health",Neurology,TX,In Network
+P000131,Carlson Ltd Health,Emergency Medicine,PA,In Network
+P000132,George-Moore Health,Primary Care,WA,In Network
+P000133,Powell-Brown Health,Neurology,MI,In Network
+P000134,Taylor PLC Health,Dermatology,WA,Out of Network
+P000135,Brown LLC Health,Primary Care,MA,Out of Network
+P000136,Smith LLC Health,Radiology,GA,In Network
+P000137,"Aguilar, Scott and Harmon Health",Pediatrics,IL,In Network
+P000138,"Knapp, Meza and Montgomery Health",Endocrinology,NC,In Network
+P000139,Larsen-Lopez Health,Emergency Medicine,MI,In Network
+P000140,Hoffman-White Health,Primary Care,PA,In Network
+P000141,Estrada-Anderson Health,Primary Care,FL,In Network
+P000142,Thompson Ltd Health,Dermatology,MA,In Network
+P000143,Weaver-Oneal Health,Neurology,OH,In Network
+P000144,"Townsend, Hendricks and Clark Health",Pediatrics,CA,In Network
+P000145,Williams LLC Health,Cardiology,MO,In Network
+P000146,Hendricks-Mcdaniel Health,Dermatology,WA,Out of Network
+P000147,Higgins PLC Health,Endocrinology,PA,In Network
+P000148,"Macias, Atkins and Acosta Health",Dermatology,NY,In Network
+P000149,Anderson-Byrd Health,Emergency Medicine,GA,Out of Network
+P000150,"Delacruz, Robertson and West Health",Endocrinology,CA,In Network
+P000151,Thomas Inc Health,Neurology,NC,In Network
+P000152,Melton Group Health,Cardiology,NC,In Network
+P000153,"Parker, Weiss and Guerra Health",Cardiology,MA,In Network
+P000154,"Taylor, Leblanc and Davis Health",Dermatology,MO,In Network
+P000155,Ali-Johnson Health,Endocrinology,IL,In Network
+P000156,"Wade, Robinson and Myers Health",Neurology,MI,In Network
+P000157,"Tyler, Lambert and Patterson Health",Emergency Medicine,MA,In Network
+P000158,Vega Inc Health,Radiology,AZ,In Network
+P000159,Sexton Ltd Health,Endocrinology,TN,In Network
+P000160,Graham LLC Health,Cardiology,IL,In Network
+P000161,"Perry, Wallace and Jackson Health",Emergency Medicine,AZ,In Network
+P000162,Gregory Inc Health,Oncology,OH,Out of Network
+P000163,Anderson and Sons Health,Pediatrics,NC,In Network
+P000164,Kelly-Taylor Health,Dermatology,NY,In Network
+P000165,"Tucker, Castillo and Morales Health",Neurology,AZ,In Network
+P000166,"Hughes, Jordan and Murray Health",Oncology,TX,In Network
+P000167,"Daniels, White and Goodwin Health",Orthopedics,GA,In Network
+P000168,"Andrews, Bentley and Arnold Health",Emergency Medicine,MO,In Network
+P000169,"Graves, Bradford and Smith Health",Orthopedics,WA,In Network
+P000170,"Vasquez, Dean and Butler Health",Emergency Medicine,GA,In Network
+P000171,Prince Group Health,Emergency Medicine,WA,In Network
+P000172,"Johnson, Dalton and Spencer Health",Dermatology,NY,In Network
+P000173,"Rojas, Heath and Pierce Health",Emergency Medicine,TN,In Network
+P000174,"Clark, Logan and Clark Health",Orthopedics,MA,In Network
+P000175,Thornton Inc Health,Cardiology,AZ,Out of Network
+P000176,Clark LLC Health,Radiology,MI,In Network
+P000177,Vazquez Group Health,Pediatrics,CA,Out of Network
+P000178,Owen LLC Health,Oncology,MI,In Network
+P000179,Marshall-Horn Health,Endocrinology,TN,In Network
+P000180,Lopez-Pittman Health,Orthopedics,MA,Out of Network
+P000181,"Campbell, Porter and Wilson Health",Dermatology,OH,In Network
+P000182,Foster-Hart Health,Endocrinology,FL,In Network
+P000183,Salas-Mccarty Health,Neurology,GA,Out of Network
+P000184,"Dunn, Gilmore and Cole Health",Primary Care,NC,In Network
+P000185,Jackson Ltd Health,Orthopedics,GA,Out of Network
+P000186,Bailey Inc Health,Pediatrics,GA,In Network
+P000187,Kirk-Rhodes Health,Primary Care,CA,In Network
+P000188,Vaughn-Green Health,Neurology,MI,In Network
+P000189,Rios-Evans Health,Oncology,MI,Out of Network
+P000190,"Baker, Burch and Brown Health",Orthopedics,NC,In Network
+P000191,Thompson and Sons Health,Dermatology,GA,Out of Network
+P000192,Jones Ltd Health,Oncology,PA,In Network
+P000193,Dyer PLC Health,Neurology,NY,In Network
+P000194,Johnson-Edwards Health,Oncology,PA,Out of Network
+P000195,"Hamilton, Smith and Tucker Health",Dermatology,GA,In Network
+P000196,"Peterson, Wheeler and White Health",Orthopedics,MI,In Network
+P000197,Jones PLC Health,Cardiology,WA,In Network
+P000198,Gillespie-Smith Health,Emergency Medicine,NC,In Network
+P000199,"Foster, Poole and Walker Health",Neurology,NY,In Network
+P000200,Fisher and Sons Health,Orthopedics,GA,In Network
+P000201,"Smith, Williams and Jacobs Health",Orthopedics,OH,In Network
+P000202,"Thompson, Wells and Webb Health",Pediatrics,NC,In Network
+P000203,"Baker, Gomez and Peterson Health",Radiology,IL,In Network
+P000204,Owens-Fletcher Health,Endocrinology,CA,In Network
+P000205,"Tapia, Wheeler and Middleton Health",Orthopedics,CA,In Network
+P000206,"Mcdonald, Taylor and Allen Health",Dermatology,GA,Out of Network
+P000207,Robertson and Sons Health,Cardiology,GA,In Network
+P000208,Little-Solis Health,Dermatology,PA,In Network
+P000209,Walls Ltd Health,Pediatrics,MO,In Network
+P000210,Lewis-Carroll Health,Oncology,CA,In Network
+P000211,"Taylor, Hansen and Davis Health",Oncology,TN,In Network
+P000212,"Blevins, Ramos and Mendoza Health",Endocrinology,NY,In Network
+P000213,Hamilton-Luna Health,Pediatrics,FL,Out of Network
+P000214,Mullins-Larsen Health,Dermatology,PA,In Network
+P000215,Carroll-Byrd Health,Pediatrics,GA,In Network
+P000216,Alexander-Sexton Health,Radiology,MO,In Network
+P000217,"Torres, Harris and Johnson Health",Endocrinology,IL,In Network
+P000218,Shields Ltd Health,Orthopedics,TN,In Network
+P000219,Nichols-Esparza Health,Oncology,OH,In Network
+P000220,Henderson-Green Health,Endocrinology,OH,Out of Network
+P000221,Hernandez Ltd Health,Cardiology,TX,In Network
+P000222,Briggs-Shelton Health,Emergency Medicine,PA,In Network
+P000223,"Morales, Flores and Baker Health",Dermatology,WA,In Network
+P000224,"Nguyen, Phillips and Vasquez Health",Neurology,IL,Out of Network
+P000225,"Goodman, Harris and Mclaughlin Health",Oncology,WA,In Network
+P000226,Jensen-Mitchell Health,Radiology,OH,In Network
+P000227,Black Group Health,Primary Care,FL,In Network
+P000228,Curtis-Wheeler Health,Dermatology,WA,In Network
+P000229,Henry LLC Health,Cardiology,NY,In Network
+P000230,Lewis LLC Health,Cardiology,TX,In Network
+P000231,Payne and Sons Health,Radiology,NC,In Network
+P000232,"Lyons, Todd and Mays Health",Neurology,NC,In Network
+P000233,"Todd, Gutierrez and Hill Health",Cardiology,TX,In Network
+P000234,"Davidson, Davis and Marshall Health",Orthopedics,TX,In Network
+P000235,Lyons-Smith Health,Neurology,IL,In Network
+P000236,"Cook, Bryant and Adams Health",Dermatology,GA,In Network
+P000237,Davis-Lawrence Health,Orthopedics,NC,Out of Network
+P000238,"Evans, Carter and Orozco Health",Primary Care,CA,In Network
+P000239,"White, Banks and Cooper Health",Oncology,TN,In Network
+P000240,Lopez-Norton Health,Pediatrics,MO,In Network
+P000241,"Henry, Mejia and Nash Health",Radiology,FL,Out of Network
+P000242,Johnson Inc Health,Pediatrics,FL,In Network
+P000243,Oneill Group Health,Radiology,AZ,In Network
+P000244,"Buck, Herrera and Johnston Health",Endocrinology,OH,In Network
+P000245,Murphy-Nichols Health,Pediatrics,IL,Out of Network
+P000246,Wilson LLC Health,Radiology,NC,In Network
+P000247,Long Group Health,Cardiology,GA,In Network
+P000248,"Wright, Ayers and Mclaughlin Health",Neurology,IL,In Network
+P000249,Sullivan-Parrish Health,Primary Care,CA,In Network
+P000250,Ramirez and Sons Health,Orthopedics,PA,In Network
